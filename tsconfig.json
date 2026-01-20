@@ -13,12 +13,15 @@
         "isolatedModules": true,
         "jsx": "react-jsx",
         "incremental": true,
+        "baseUrl": ".",
         "plugins": [
             {
                 "name": "next"
             }
         ],
         "paths": {
+            "@/storyblok-types": [".storyblok/types/289849309933812/storyblok-components"], // Kingspan Holdings (Irl) Limited Organization dev space
+            "@/components/*": ["src/components/*"],
             "@/*": ["./src/*"]
         }
     },

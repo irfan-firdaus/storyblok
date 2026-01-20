@@ -1,0 +1,24 @@
+.toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.5rem;
+    background-color: #1a64e9;
+    color: #fff;
+}
+
+.title {
+    margin: 0;
+    font-weight: 700;
+}
+
+.button {
+    font-size: 0.875rem;
+    text-decoration: underline;
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    padding: 0.25rem 0.5rem;
+}
