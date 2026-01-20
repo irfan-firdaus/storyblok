@@ -7,7 +7,13 @@ import importPlugin from 'eslint-plugin-import'
 export default defineConfig([
     ...nextVitals,
     ...nextTs,
-    globalIgnores(['.next/**', 'out/**', 'build/**', 'next-env.d.ts']),
+    globalIgnores([
+        '.next/**',
+        'out/**',
+        'build/**',
+        'next-env.d.ts',
+        '.storyblok/**', // ignore Storyblok generated types
+    ]),
     {
         plugins: {
             import: importPlugin,
