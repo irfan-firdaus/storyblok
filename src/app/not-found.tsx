@@ -1,17 +1,12 @@
-import Link from 'next/link'
+import { Fallback } from '@/components/fallback'
 
-import { paths } from '@/config/paths'
-
-const NotFoundPage = () => {
+export default function NotFound() {
     return (
-        <div>
-            <h1>404 - Not Found</h1>
-            <p>Sorry, the page you are looking for does not exist.</p>
-            <Link href={paths.home.getHref()} replace>
-                Go to Home
-            </Link>
-        </div>
+        <Fallback
+            variant="global"
+            title="404 - Page not found"
+            message="Sorry, the page you are looking for does not exist."
+            showHomeLink
+        />
     )
 }
-
-export default NotFoundPage

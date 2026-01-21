@@ -20,4 +20,4 @@ This project leverages a "Component-Driven" architecture, where Storyblok's visu
 
 ## Contribute to this project
 
-The project is managed in [JIRA](https://jira.youweagency.com/secure/RapidBoard.jspa?projectKey=P002937&rapidView=2080) and an overview of the current project team can be found in the [Syngenta confluence space](https://confluence.youweagency.com/spaces/2985505195/pages/220988946/Customer+Home).
+The project is managed in [JIRA](https://jira.youweagency.com/secure/RapidBoard.jspa?projectKey=P002937&rapidView=2080) and an overview of the current project team can be found in the [Kingspan confluence space](https://confluence.youweagency.com/spaces/2985505195/pages/220988946/Customer+Home).

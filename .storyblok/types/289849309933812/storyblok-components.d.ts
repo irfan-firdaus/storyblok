@@ -2,6 +2,7 @@
 // DO NOT MODIFY THIS FILE BY HAND.
 export interface Page {
   body?: (Page | Teaser)[];
+  seo?: unknown;
   component: "page";
   _uid: string;
   [k: string]: unknown;
@@ -13,3 +14,5 @@ export interface Teaser {
   _uid: string;
   [k: string]: unknown;
 }
+
+export type ContentType = Page;

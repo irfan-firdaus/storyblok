@@ -30,7 +30,7 @@ pnpm install
 
 ## Install storyblok CLI and use for typing
 
-- `npm i storyblok -g` (install globaly)
+- `pnpm i storyblok -g` (install globaly)
 - `storyblok --version` (check if it is installed and version)
 - `storyblok login` (use Token - always works and is more secure)
 - `storyblok components pull --space <Space ID>`

@@ -2,6 +2,7 @@ import { apiPlugin, storyblokInit } from '@storyblok/react/rsc'
 
 import { Page } from '@/components/blocks/Page'
 import { Teaser } from '@/components/blocks/Teaser'
+import { Fallback } from '@/components/fallback'
 
 export const storyblokComponents = {
     page: Page,
@@ -22,5 +23,12 @@ export const getStoryblokApi = (preview = false) => {
         apiOptions: {
             region: spaceRegion,
         },
+        enableFallbackComponent: true,
+        customFallbackComponent: () =>
+            Fallback({
+                variant: 'component',
+                title: 'Component not found',
+                message: 'This Storyblok component could not be rendered.',
+            }),
     })()
 }
