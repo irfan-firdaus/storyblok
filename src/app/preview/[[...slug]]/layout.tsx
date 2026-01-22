@@ -1,6 +1,6 @@
 import { draftMode } from 'next/headers'
 
-import { DraftToolbar } from '@/components/DraftToolbar'
+import { DraftToolbar } from '@/components/draft-toolbar'
 import { StoryblokProvider } from '@/lib/storyblok/provider'
 
 export default async function PreviewLayout({

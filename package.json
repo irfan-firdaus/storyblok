@@ -8,6 +8,7 @@
         "build": "next build",
         "start": "next start",
         "lint": "eslint",
+        "lint:css": "stylelint \"**/*.css\"",
         "prepare": "husky",
         "sb:pull": "dotenv -e .env.local -- sh -c 'storyblok components pull --space $STORYBLOK_SPACE_ID'",
         "sb:generate-types": "dotenv -e .env.local -- sh -c 'storyblok components pull --space $STORYBLOK_SPACE_ID && storyblok types generate --space $STORYBLOK_SPACE_ID'"
