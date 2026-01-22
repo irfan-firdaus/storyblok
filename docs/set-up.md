@@ -10,66 +10,96 @@ You will need to install the following as prerequisites to getting started:
 
 ## Installing
 
-Firstly, make sure you're using the correct version of node
+Firstly, make sure you're using the correct version of Node:
 
 ```bash
 nvm use
 ```
 
-...and ensure you are using the most recent version of Pnpm
+...and ensure you are using the most recent version of pnpm:
 
 ```bash
 corepack enable
 ```
 
-Then install dependencies
+Then install dependencies:
 
 ```bash
 pnpm install
 ```
 
-## Install storyblok CLI and use for typing
+### Set up Storyblok
 
-- `npm i storyblok -g` (install globaly)
-- `storyblok --version` (check if it is installed and version)
-- `storyblok login` (use Token - always works and is more secure)
-- `storyblok components pull --space <Space ID>`
-- `storyblok types generate --space <Space ID>`
+If you haven't already, install Storyblok globally:
 
-## Set ENV vars
+```bash
+npm i storyblok -g
+```
 
-- create file .env.local
-- Get access tokens here: `https://app.storyblok.com/#/me/spaces/<SPACE-ID>/settings?tab=api`
-- add `NEXT_PUBLIC_STORYBLOK_PREVIEW_ACCESS_TOKEN=<YOUR-SPACE-PREVIEW-TOKEN>`.
-    - Obligatory.
-- add `STORYBLOK_PUBLIC_ACCESS_TOKEN=<YOUR-SPACE-PUBLIC-TOKEN>`.
-    - Optional. Preview token already has access to draft and preview mode.
-- add `DRAFT_TOOLBAR_ENABLED=false` if want to locally disable Draft Mode toolbar.
-- add `STORYBLOK_SPACE_REGION=<YOUR-SPACE-REGION>`.
-    - Can be 'eu', 'us', 'ap', 'ca', 'cn'. Default is 'en'.
+And to check that application is installed correctly:
+
+```bash
+storyblok --version
+```
+
+Finally log-in to Storyblok:
+
+```bash
+storyblok login
+```
+
+You will be prompted to log-in via email or Personal Access Token. The recommendation is to use a Personal Access Token, which can be generated in your [Storyblok account settings](https://app.storyblok.com/#/me/account?tab=token).
+
+To test test that you are authenticated properly run:
+
+```bash
+pnpm sb:pull
+```
 
 ## Configuration
 
-Configure the environment variables in the [configuration](../src/config/) folder
+Set up your environment variables by copying the [.env.template](../.env.template) file and renaming it to .env.local. The following .env variables should be configured:
 
-Set the right Baseline version to target in the [esLint](../eslint.config.mjs) config
+### Storyblok Preview Access Token
+
+`NEXT_PUBLIC_STORYBLOK_PREVIEW_ACCESS_TOKEN=<YOUR-SPACE-PREVIEW-TOKEN>`
+
+### Storyblok Public Access Token
+
+Set an optional Preview Token to access to draft and preview mode.
+
+`NEXT_PUBLIC_STORYBLOK_PUBLIC_ACCESS_TOKEN=<YOUR-SPACE-PUBLIC-TOKEN>`
+
+### Storyblok Space Region
+
+Set the region that your Storyblok region is configured for. This can be 'eu', 'us', 'ap', 'ca' or 'cn'. The default is 'en'.
+
+`STORYBLOK_SPACE_REGION=<YOUR-SPACE-REGION>`
+
+### Storyblok Draft Toolbar
+
+Toggle the visibility of the Draft Mode toolbar:
+
+`DRAFT_TOOLBAR_ENABLED=<true/false>`
 
 ## Development
 
-Finally, start developing
+Finally, start developing:
 
 ```bash
 pnpm dev
 ```
 
-In case preview in Visual Editor is needed, it works only with https
+To use the preview mode within Storyblok's visual editor the application needs to be served via https. To do so, run this command instead:
 
 ```bash
 pnpm dev:https
 ```
 
-As we implemented [Enable Draft Mode in Next.js for Storyblok Visual Editor](https://www.storyblok.com/tp/nextjs-draft-mode-visual-editor), in order to access draft content locally, one has to use the URL with preview in it.
+In order to access draft content locally, launch the application using via the '/preview' URL:
 
 ```bash
 https://localhost:3000/preview
 ```
+
+For more info, read "[Enable Draft Mode in Next.js for Storyblok Visual Editor](https://www.storyblok.com/tp/nextjs-draft-mode-visual-editor)"
