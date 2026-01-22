@@ -1,5 +1,258 @@
 [
   {
+    "name": "button",
+    "display_name": null,
+    "description": "Buttons are used to trigger a clear action. Use them for primary calls-to-action (CTAs) or for important links where the user is expected to do something next.",
+    "created_at": "2026-01-22T14:08:19.534Z",
+    "updated_at": "2026-01-22T19:32:31.580Z",
+    "id": 136811722901797,
+    "schema": {
+      "text": {
+        "type": "text",
+        "pos": 0,
+        "id": "ZFuLgO7oRsenYhCr4CeIAg",
+        "required": false,
+        "conditional_settings": [
+          {
+            "modifications": [
+              {
+                "required": true
+              }
+            ],
+            "rule_match": "any",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "icon",
+                  "field_attr": "value"
+                },
+                "validation": "empty",
+                "value": null
+              }
+            ]
+          }
+        ]
+      },
+      "variant": {
+        "type": "option",
+        "pos": 1,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "7cc226da-c373-4b2e-b85a-f920232b85dc",
+            "name": "primary",
+            "value": "primary"
+          },
+          {
+            "_uid": "445116e7-1b37-4aa3-a277-42342b5773d2",
+            "value": "secondary",
+            "name": "secondary"
+          },
+          {
+            "_uid": "972df846-c6cf-4115-a581-159c9f1e6fa8",
+            "value": "surface",
+            "name": "surface"
+          },
+          {
+            "_uid": "fdc727e5-1f6f-4aa6-be36-9344b24cf31d",
+            "value": "inverted",
+            "name": "inverted"
+          }
+        ],
+        "default_value": "primary",
+        "required": true,
+        "id": "2fV4LhNNSn-bVjM_ELzJSA"
+      },
+      "size": {
+        "type": "option",
+        "pos": 2,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "e5795181-7c94-4295-a5b1-922b96593e05",
+            "name": "small",
+            "value": "small"
+          },
+          {
+            "_uid": "e5a40331-fe3c-44ec-8b0e-1dab80bc45b9",
+            "value": "medium",
+            "name": "medium"
+          },
+          {
+            "_uid": "742a818b-780d-4b2b-9670-424112f32e10",
+            "value": "large",
+            "name": "large"
+          }
+        ],
+        "default_value": "medium",
+        "id": "rFhzulnxTaiz7GMq8Pqzcw"
+      },
+      "href": {
+        "type": "multilink",
+        "pos": 3,
+        "display_name": "link",
+        "allow_target_blank": true,
+        "description": "Configure the button's link destination. Leave empty for non-navigating buttons. Supports internal pages (client-side navigation), external URLs, and email addresses.",
+        "email_link_type": true,
+        "asset_link_type": false,
+        "show_anchor": true,
+        "id": "wmI5jbhgSdapFa0c6OusxA"
+      },
+      "tab-80c66527-85c5-4a67-be9f-8a25a3690da3": {
+        "display_name": "Icon",
+        "keys": [
+          "iconPosition",
+          "icon",
+          "ariaLabel"
+        ],
+        "pos": 4,
+        "type": "tab",
+        "id": "gMZlJ4XFSme-n4olo2kNow",
+        "name": "tab-80c66527-85c5-4a67-be9f-8a25a3690da3"
+      },
+      "tab-51fac2fd-4a81-4760-9c72-740f447a5c46": {
+        "display_name": "Submitting",
+        "keys": [
+          "submittingText",
+          "submitting"
+        ],
+        "pos": 6,
+        "type": "tab",
+        "id": "UfrC_UqBR2CccnQPRHpcRg",
+        "name": "tab-51fac2fd-4a81-4760-9c72-740f447a5c46"
+      },
+      "submitting": {
+        "type": "boolean",
+        "pos": 7,
+        "id": "rK2u3HunRw24c568QNVf8A"
+      },
+      "submittingText": {
+        "type": "text",
+        "pos": 8,
+        "conditional_settings": [
+          {
+            "modifications": [
+              {}
+            ],
+            "rule_match": "any",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "submitting",
+                  "field_attr": "value"
+                },
+                "validation": "equals",
+                "value": true
+              }
+            ]
+          }
+        ],
+        "id": "aoE_8qiLTbCl1uij_fTJDw"
+      },
+      "icon": {
+        "type": "option",
+        "pos": 9,
+        "id": "PQ6SITsFRVWI1F_LwO1_gg",
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "480c4e99-b962-4bc4-9299-008f8d78bfc1",
+            "name": "arrow",
+            "value": "arrow"
+          },
+          {
+            "_uid": "6cc498e3-e323-492b-93fd-b23c6edc9f67",
+            "value": "add",
+            "name": "add"
+          }
+        ]
+      },
+      "iconPosition": {
+        "type": "option",
+        "pos": 10,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "e6987a44-885a-4fbb-b827-245825a6615d",
+            "name": "trailing",
+            "value": "trailing"
+          },
+          {
+            "_uid": "03e1f103-dad1-4a9e-a461-335ec76a1be1",
+            "value": "leading",
+            "name": "leading"
+          }
+        ],
+        "default_value": "trailing",
+        "conditional_settings": [
+          {
+            "modifications": [
+              {
+                "required": true
+              }
+            ],
+            "rule_match": "any",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "icon",
+                  "field_attr": "value"
+                },
+                "validation": "not_empty",
+                "value": null
+              }
+            ]
+          }
+        ],
+        "id": "0SV1qLaVTtm7Sfq77MUsIw"
+      },
+      "ariaLabel": {
+        "type": "text",
+        "pos": 11,
+        "conditional_settings": [
+          {
+            "modifications": [
+              {
+                "required": true
+              }
+            ],
+            "rule_match": "any",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "text",
+                  "field_attr": "value"
+                },
+                "validation": "empty",
+                "value": null
+              }
+            ]
+          }
+        ],
+        "id": "JxIP_5wxSTO-QG-e7vFKcw"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "button",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-light-red)",
+    "icon": "layout-panel-top",
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
     "name": "fallback-tester",
     "display_name": null,
     "description": "fallback tester component",

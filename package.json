@@ -11,10 +11,12 @@
         "lint:css": "stylelint \"**/*.css\"",
         "prepare": "husky",
         "sb:pull": "dotenv -e .env.local -- sh -c 'storyblok components pull --space $STORYBLOK_SPACE_ID'",
-        "sb:generate-types": "dotenv -e .env.local -- sh -c 'storyblok components pull --space $STORYBLOK_SPACE_ID && storyblok types generate --space $STORYBLOK_SPACE_ID'"
+        "sb:generate-types": "dotenv -e .env.local -- sh -c 'storyblok types generate --space $STORYBLOK_SPACE_ID'",
+        "sb:sync": "dotenv -e .env.local -- sh -c 'storyblok components pull --space $STORYBLOK_SPACE_ID && storyblok types generate --space $STORYBLOK_SPACE_ID'"
     },
     "dependencies": {
         "@storyblok/react": "^5.4.20",
+        "@svgr/webpack": "^8.1.0",
         "class-variance-authority": "^0.7.1",
         "clsx": "^2.1.1",
         "next": "16.1.1",

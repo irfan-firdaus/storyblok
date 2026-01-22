@@ -20,7 +20,10 @@
             }
         ],
         "paths": {
-            "@/storyblok-types": [".storyblok/types/289849309933812/storyblok-components"], // Kingspan Holdings (Irl) Limited Organization dev space
+            "@/storyblok-types": [
+                ".storyblok/types/289849309933812/storyblok-components"
+            ], // Kingspan Holdings (Irl) Limited Organization dev space
+            "@/storyblok-base-types": [".storyblok/types/storyblok"],
             "@/components/*": ["src/components/*"],
             "@/*": ["./src/*"]
         }

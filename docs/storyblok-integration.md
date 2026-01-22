@@ -18,7 +18,8 @@ To maintain consistency across the projects, we follow a unidirectional flow fro
 
 - Define: Add or update fields (Bloks) in the Storyblok UI.
 - Pull: Sync the updated schema to the repo using `pnpm run sb:pull`.
-- Generate: Update TypeScript interfaces automatically via `pnpm run sb:generate-types`. This will pull the component schema first to ensure the most up-to-date definitions are used.
+- Generate: Update TypeScript interfaces automatically via `pnpm run sb:generate-types`.
+- Sync: Update the schema AND types in one command via `pnpm run sb:sync`.
 - Implement: Use the newly generated types in your Next.js components.
 
 ### Sharing Storyblok schema across environments
