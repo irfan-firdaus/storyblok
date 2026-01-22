@@ -10,14 +10,13 @@ This project leverages a "Component-Driven" architecture, where Storyblok's visu
 - [Set up](docs/set-up.md)
 - [Project standards](docs/project-standards.md)
 - [Project structure](docs/project-structure.md)
-- [Components](docs/components.md)
-- [Styling](docs/styling.md)
-- [API layer](docs/api-layer.md)
+- [Components and styling](docs/components.md)
+- [Storyblok: Configuration and block management](docs/storyblok-integration.md)
+- [Storyblok: Developing and testing](docs/storyblok-visual-editor.md)
 - [Error handling](docs/error-handling.md)
 - [Security](docs/security.md)
 - [SEO](docs/seo.md)
-- [Storyblok specific](docs/storyblok-specific.md)
 
 ## Contribute to this project
 
-The project is managed in [JIRA](https://jira.youweagency.com/secure/RapidBoard.jspa?projectKey=P002937&rapidView=2080) and an overview of the current project team can be found in the [Syngenta confluence space](https://confluence.youweagency.com/spaces/2985505195/pages/220988946/Customer+Home).
+The project is managed in [JIRA](https://jira.youweagency.com/secure/RapidBoard.jspa?projectKey=P002937&rapidView=2080) and an overview of the current project team can be found in the [Kingspan Confluence space](https://confluence.youweagency.com/spaces/2985505195/pages/220988946/Customer+Home).
