@@ -3,12 +3,14 @@ import { apiPlugin, storyblokInit } from '@storyblok/react/rsc'
 import { Button } from '@/components/blocks/button'
 import { Page } from '@/components/blocks/Page'
 import { Teaser } from '@/components/blocks/Teaser'
+import { Title } from '@/components/blocks/title'
 import { Fallback } from '@/components/fallback'
 
 export const storyblokComponents = {
     page: Page,
     teaser: Teaser,
     button: Button,
+    title: Title,
 }
 
 export const getStoryblokApi = (preview = false) => {

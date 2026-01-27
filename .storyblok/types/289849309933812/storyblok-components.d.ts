@@ -24,7 +24,7 @@ export interface FallbackTester {
 }
 
 export interface Page {
-  body?: (Button | FallbackTester | Page | Teaser)[];
+  body?: (Button | FallbackTester | Page | Teaser | Title)[];
   seo?: unknown;
   component: "page";
   _uid: string;
@@ -34,6 +34,30 @@ export interface Page {
 export interface Teaser {
   headline?: string;
   component: "teaser";
+  _uid: string;
+  [k: string]: unknown;
+}
+
+export interface Title {
+  text: string;
+  color: "" | "brand" | "surface" | "surface-inverse";
+  as: "" | "h1" | "h2" | "h3" | "h4" | "h5" | "text";
+  size:
+    | ""
+    | "bodyXs"
+    | "bodySm"
+    | "bodyMd"
+    | "bodyLg"
+    | "bodyXl"
+    | "headingXs"
+    | "headingSm"
+    | "headingMd"
+    | "headingLg"
+    | "headingXl"
+    | "heading2Xl"
+    | "heading3Xl";
+  bold?: boolean;
+  component: "title";
   _uid: string;
   [k: string]: unknown;
 }
