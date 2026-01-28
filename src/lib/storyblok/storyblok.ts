@@ -1,5 +1,6 @@
 import { apiPlugin, storyblokInit } from '@storyblok/react/rsc'
 
+import { DownloadCard } from '@/components/blocks/download-card'
 import { Page } from '@/components/blocks/Page'
 import { Teaser } from '@/components/blocks/Teaser'
 import { Fallback } from '@/components/fallback'
@@ -7,6 +8,8 @@ import { Fallback } from '@/components/fallback'
 export const storyblokComponents = {
     page: Page,
     teaser: Teaser,
+    'download-card': DownloadCard,
+    'fallback-tester': Fallback,
 }
 
 export const getStoryblokApi = (preview = false) => {

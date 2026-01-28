@@ -1,0 +1,218 @@
+@layer components {
+    .wrapper {
+        container-type: inline-size;
+    }
+
+    .base {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--ks-spacing-sm);
+        position: relative;
+        transition: var(--ks-transition-quick) background-color
+        var(--ks-transition-ease-in-out);
+    }
+
+    .image {
+        anchor-name: --image-anchor;
+        aspect-ratio: 1 / 1;
+        display: flex;
+        justify-content: center;
+        max-height: var(--ks-size-16);
+        overflow: hidden;
+        position: relative;
+
+        img {
+            border-radius: var(--ks-border-radius-md);
+            max-height: 100%;
+            width: auto;
+            transition: transform var(--ks-transition-hover)
+            var(--ks-transition-ease-in-out);
+        }
+    }
+
+    .body {
+        display: flex;
+        flex: 1 1 auto;
+        flex-direction: column;
+        gap: var(--ks-spacing-2xs);
+    }
+
+    .title {
+        color: var(--ks-color-content-base);
+        font-size: var(--ks-text-mobile-body-size-sm);
+
+        @media screen and (width >= 480px) {
+            font-size: var(--ks-text-desktop-body-size-lg);
+        }
+    }
+
+    .file-info {
+        align-items: center;
+        display: flex;
+        gap: var(--ks-spacing-2xs);
+        line-height: var(--ks-line-height-tight);
+        min-height: calc(var(--ks-size-base) * 5);
+
+        .meta-data {
+            align-items: center;
+            border: var(--ks-border-width-thin) solid
+            var(--ks-color-primary-800);
+            border-radius: var(--ks-border-radius-xs);
+            color: var(--ks-color-content-base);
+            display: flex;
+            font-size: var(--ks-font-size-12);
+            gap: var(--ks-size-base);
+            letter-spacing: var(--ks-font-spacing-0-5);
+            padding-inline: var(--ks-size-base);
+            text-transform: uppercase;
+
+            span {
+                align-items: center;
+                display: inline-flex;
+                gap: var(--ks-size-base);
+
+                &::before {
+                    background-color: var(--ks-color-surface-inverse);
+                    border-radius: var(--ks-border-radius-circular);
+                    content: '';
+                    height: var(--ks-size-base);
+                    width: var(--ks-size-base);
+                }
+
+                &:first-child::before {
+                    display: none;
+                }
+            }
+
+            .bold {
+                font-family: var(--ks-font-family-bold);
+            }
+        }
+
+        .category {
+            color: var(--ks-color-content-2);
+            font-size: var(--ks-font-size-14);
+        }
+    }
+
+    .actions {
+        display: flex;
+        gap: var(--ks-size-2);
+        transition: var(--ks-transition-quick) opacity
+        var(--ks-transition-ease-in-out);
+
+        @container (width < 480px) {
+            flex: 1 0 100%;
+
+            .action-button {
+                flex: 1 1 auto;
+                font-size: var(--ks-text-button-size-sm);
+                min-height: var(--ks-size-10);
+
+                > span {
+                    gap: var(--ks-spacing-2xs);
+                }
+
+                svg {
+                    height: var(--ks-size-4);
+                    width: var(--ks-size-4);
+                }
+            }
+        }
+
+        @container (width >= 480px) {
+            gap: var(--ks-size-base);
+
+            .action-button {
+                padding-inline: var(--ks-spacing-xs);
+
+                > span {
+                    gap: 0;
+                }
+
+                .action-button-text {
+                    display: none;
+                }
+            }
+        }
+    }
+
+    @container (width >= 480px) {
+        .base {
+            padding-inline: var(--ks-spacing-sm);
+
+            &:hover {
+                background-color: var(--ks-color-neutral-50);
+            }
+
+            &:has(.checkbox-wrapper [type='checkbox']:focus-visible),
+            &:has(.actions button:focus-visible, .actions a:focus-visible),
+            &:hover {
+                .actions,
+                .checkbox-wrapper {
+                    opacity: 1;
+                }
+            }
+
+            .checkbox-wrapper {
+                opacity: 0;
+
+                &:has([type='checkbox']:checked) {
+                    opacity: 1;
+                }
+            }
+
+            .actions {
+                opacity: 0;
+
+                .action-button {
+                    min-height: var(--ks-size-12);
+                    min-width: var(--ks-size-12);
+                }
+            }
+        }
+
+        /* Variants, desktop only */
+
+        .list {
+            align-items: center;
+            padding-block: var(--ks-spacing-md);
+        }
+
+        .grid {
+            align-items: center;
+            border-radius: var(--ks-border-radius-md);
+            flex-direction: column;
+            gap: var(--ks-spacing-sm);
+            padding-block: var(--ks-spacing-lg);
+
+            &:hover {
+                background-color: var(--ks-color-neutral-50);
+            }
+
+            .image {
+                max-height: none;
+            }
+
+            .body {
+                align-items: center;
+                flex-direction: column;
+            }
+
+            .checkbox-wrapper {
+                position: absolute;
+                right: var(--ks-spacing-sm);
+                top: var(--ks-spacing-sm);
+                z-index: 1;
+            }
+
+            .actions {
+                position: absolute;
+                position-anchor: --image-anchor;
+                position-area: center;
+                position-visibility: anchors-visible;
+                z-index: 1;
+            }
+        }
+    }
+}
