@@ -37,8 +37,36 @@ export interface FallbackTester {
   [k: string]: unknown;
 }
 
+export interface GlobalSettings {
+  logo_header?: (
+    | Button
+    | DownloadCard
+    | FallbackTester
+    | GlobalSettings
+    | Page
+    | Teaser
+    | TextCard
+    | Title
+    | VideoCard
+  )[];
+  logo_footer?: (
+    | Button
+    | DownloadCard
+    | FallbackTester
+    | GlobalSettings
+    | Page
+    | Teaser
+    | TextCard
+    | Title
+    | VideoCard
+  )[];
+  component: "global-settings";
+  _uid: string;
+  [k: string]: unknown;
+}
+
 export interface Page {
-  body?: (Button | DownloadCard | FallbackTester | Page | Teaser | TextCard | Title | VideoCard)[];
+  body?: (Button | DownloadCard | FallbackTester | GlobalSettings | Page | Teaser | TextCard | Title | VideoCard)[];
   seo?: unknown;
   component: "page";
   _uid: string;
@@ -102,4 +130,4 @@ export interface VideoCard {
   [k: string]: unknown;
 }
 
-export type ContentType = FallbackTester | Page;
+export type ContentType = FallbackTester | GlobalSettings | Page;

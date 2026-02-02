@@ -448,6 +448,62 @@
     "metadata": {}
   },
   {
+    "name": "global-settings",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-02-02T10:08:27.561Z",
+    "updated_at": "2026-02-02T12:20:58.760Z",
+    "id": 140645611779144,
+    "schema": {
+      "logo_header": {
+        "type": "bloks",
+        "pos": 0,
+        "conditional_settings": [],
+        "restrict_type": "",
+        "restrict_components": false,
+        "id": "nJsreaCbTqCn0TwyB29GDg"
+      },
+      "tab-ad371f12-c309-4a75-9ccb-de8881f25f55": {
+        "display_name": "Header",
+        "keys": [
+          "logo_header"
+        ],
+        "pos": 1,
+        "type": "tab",
+        "id": "rTcfEsMJSnWcy96IgfJfVQ"
+      },
+      "tab-f923ac99-838f-4663-86de-3559bd3c04c0": {
+        "display_name": "Footer",
+        "keys": [
+          "logo_footer"
+        ],
+        "pos": 2,
+        "type": "tab",
+        "id": "-SOsmYOPRmOG3jVZvTwEwA"
+      },
+      "logo_footer": {
+        "type": "bloks",
+        "pos": 3,
+        "id": "I_hjNyIkQ_qWA_y4XuAZbQ"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": true,
+    "preview_tmpl": null,
+    "is_nestable": false,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "global-settings",
+    "component_group_uuid": null,
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
     "name": "page",
     "display_name": null,
     "description": null,
