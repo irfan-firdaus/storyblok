@@ -7,11 +7,11 @@ import { resolveLink } from '@/lib/storyblok/link'
 import type { StoryblokMultilink } from '@/storyblok-base-types'
 import type { Button as ButtonBlok } from '@/storyblok-types'
 
-interface Props {
+interface ButtonProps {
     blok: ButtonBlok & { href?: StoryblokMultilink }
 }
 
-export const Button = ({ blok }: Props) => {
+export const Button = ({ blok }: ButtonProps) => {
     const isIconOnly = blok.icon && !blok.text
     const { as, href, target, rel } = resolveLink(blok.href)
 
@@ -24,8 +24,6 @@ export const Button = ({ blok }: Props) => {
             href={href}
             target={target}
             rel={rel}
-            submitting={blok.submitting}
-            submittingText={blok.submittingText}
             icon={renderIcon(blok.icon)}
             iconPosition={blok.iconPosition || 'trailing'}
             aria-label={isIconOnly ? blok.ariaLabel : undefined}
