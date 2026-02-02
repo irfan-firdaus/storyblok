@@ -1,9 +1,10 @@
 'use client'
 
-import { storyblokEditable, type SbBlokData } from '@storyblok/react/rsc'
 import Image from 'next/image'
 
 import { DownloadCard as BaseDownloadCard } from '@/components/content/download-card'
+import { Fallback } from '@/components/fallback'
+import { sbEditable } from '@/lib/storyblok/helpers'
 import type { DownloadCard as DownloadCardBlok } from '@/storyblok-types'
 
 interface Props {
@@ -37,9 +38,10 @@ export const DownloadCard = ({ blok }: Props) => {
         // show error in preview mode
         if (!!blok._editable) {
             return (
-                <>
-                    <p>{`Error: '${extension}' files types are not support for downloads`}</p>
-                </>
+                <Fallback
+                    title="Wrong file type"
+                    message={`'${extension}' is not support for downloads. Please use one of the following file types: ${ALLOWED_EXTS.join()}`}
+                />
             )
         }
 
@@ -52,7 +54,7 @@ export const DownloadCard = ({ blok }: Props) => {
 
     return (
         <BaseDownloadCard
-            {...storyblokEditable(blok as SbBlokData)}
+            {...sbEditable(blok)}
             variant={blok.variant}
             source={fileUrl}
             isSelectable={blok.selectable}
@@ -71,7 +73,11 @@ export const DownloadCard = ({ blok }: Props) => {
             )}
             <BaseDownloadCard.Body>
                 <BaseDownloadCard.Title
-                    as={blok.as === 'text' || !blok.as ? 'p' : blok.title_as}
+                    as={
+                        blok.title_as === 'text' || !blok.title_as
+                            ? 'p'
+                            : blok.title_as
+                    }
                 >
                     {blok.title}
                 </BaseDownloadCard.Title>

@@ -257,7 +257,7 @@
     "display_name": "",
     "description": "The Download Card is a content card specifically used for downloadable files (e.g., brochures, datasheets, manuals). It presents key details and provides clear access to download actions.",
     "created_at": "2026-01-27T14:52:12.020Z",
-    "updated_at": "2026-01-29T13:31:06.605Z",
+    "updated_at": "2026-01-29T14:10:32.129Z",
     "id": 138591977566028,
     "schema": {
       "source": {
@@ -404,10 +404,15 @@
       {
         "id": 138924255857693,
         "name": "download"
+      },
+      {
+        "id": 138924270005278,
+        "name": "card"
       }
     ],
     "internal_tag_ids": [
-      "138924255857693"
+      "138924255857693",
+      "138924270005278"
     ],
     "content_type_asset_preview": null,
     "metadata": {}
@@ -505,6 +510,127 @@
     "icon": null,
     "internal_tags_list": [],
     "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "text-card",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-01-29T15:00:18.938Z",
+    "updated_at": "2026-01-29T16:07:24.929Z",
+    "id": 139301760777684,
+    "schema": {
+      "heading": {
+        "type": "text",
+        "pos": 0,
+        "id": "AEWKu3ABRZOXvn8m-Gcy5Q"
+      },
+      "title": {
+        "type": "text",
+        "pos": 1,
+        "id": "mSRAIyglTn-CmTgSMb5uaA"
+      },
+      "title_as": {
+        "type": "option",
+        "pos": 2,
+        "use_uuid": true,
+        "id": "ITH-AUMwS4SbUWUWl649rA",
+        "options": [
+          {
+            "_uid": "4b1af3b6-dceb-4ad5-a237-a2b7b778f079",
+            "name": "h1",
+            "value": "h1"
+          },
+          {
+            "_uid": "7ddaf140-8d55-4a25-9463-1e3bdfa841c6",
+            "value": "h2",
+            "name": "h2"
+          },
+          {
+            "_uid": "1377464d-41a6-4550-83da-4927a422e086",
+            "value": "h3",
+            "name": "h3"
+          },
+          {
+            "_uid": "f89118f7-0cf0-406a-a60e-8617b1ec57b5",
+            "value": "h4",
+            "name": "h4"
+          },
+          {
+            "_uid": "3e88c182-d7cf-48db-b954-c448a95570fb",
+            "value": "h5",
+            "name": "h5"
+          },
+          {
+            "_uid": "c7619e3b-dcf5-4287-95c9-c24b3ffb14e0",
+            "value": "text",
+            "name": "text"
+          }
+        ],
+        "exclude_empty_option": true,
+        "default_value": "h2",
+        "required": true
+      },
+      "link": {
+        "type": "multilink",
+        "pos": 3,
+        "allow_target_blank": true,
+        "show_anchor": true,
+        "description": "Link on the Title",
+        "id": "Wbyhq6IfRQWKlkafqBdBGA"
+      },
+      "lead_text": {
+        "type": "text",
+        "pos": 4,
+        "id": "SN97xAsCTti6If6XVJEnoQ"
+      },
+      "text": {
+        "type": "text",
+        "pos": 5,
+        "id": "rjkxoRPoTa-7Ls0uVl5_hA"
+      },
+      "cta": {
+        "type": "bloks",
+        "pos": 6,
+        "id": "W3IIfrGPQSm5NKqC8wJnvQ",
+        "conditional_settings": [],
+        "minimum": 0,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "button"
+        ],
+        "component_denylist": [],
+        "description": "Call To Action Button",
+        "maximum": 1
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "text-card",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-lavender)",
+    "icon": "align-left",
+    "internal_tags_list": [
+      {
+        "id": 138924270005278,
+        "name": "card"
+      },
+      {
+        "id": 139301716995186,
+        "name": "text"
+      }
+    ],
+    "internal_tag_ids": [
+      "139301716995186",
+      "138924270005278"
+    ],
     "content_type_asset_preview": null,
     "metadata": {}
   },
@@ -696,6 +822,112 @@
     "icon": "layout-panel-top",
     "internal_tags_list": [],
     "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "video-card",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-01-29T13:47:45.054Z",
+    "updated_at": "2026-01-29T14:46:27.260Z",
+    "id": 139283927276305,
+    "schema": {
+      "source": {
+        "type": "asset",
+        "pos": 0,
+        "required": true,
+        "id": "Vc968jl9T9SysXYAVPoCAQ",
+        "filetypes": [
+          "videos"
+        ]
+      },
+      "autoplay": {
+        "type": "boolean",
+        "pos": 1,
+        "id": "Ej8tC0WTTnSz-wvXTQcppA"
+      },
+      "progressLabel": {
+        "type": "text",
+        "pos": 2,
+        "id": "K7QAr-boQC6i2iAESPz0Cw"
+      },
+      "playLabel": {
+        "type": "text",
+        "pos": 3,
+        "id": "THOzC3BeS1G7_NF5L4Fq_w"
+      },
+      "muteLabel": {
+        "type": "text",
+        "pos": 4,
+        "id": "1j8XSfHzSY6vZqfQGY_OKg"
+      },
+      "variant": {
+        "type": "option",
+        "pos": 5,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "d6d86618-c35e-4c83-8f29-1fe61d3a3984",
+            "name": "simple",
+            "value": "simple"
+          },
+          {
+            "_uid": "ff6b36fc-e488-434e-ac34-9ef4ca2b1ad1",
+            "value": "detailed",
+            "name": "detailed"
+          }
+        ],
+        "default_value": "simple",
+        "id": "BH51zeJ9RlCkBc67VygN0A"
+      },
+      "fullscreenLabel": {
+        "type": "text",
+        "pos": 6,
+        "conditional_settings": [
+          {
+            "modifications": [
+              {
+                "display": "hide"
+              }
+            ],
+            "rule_match": "any",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "variant",
+                  "field_attr": "value"
+                },
+                "validation": "equals",
+                "value": "simple"
+              }
+            ]
+          }
+        ],
+        "id": "qZO9n8aFSoKNqcW4XkFWWA"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "video-card",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-lavender)",
+    "icon": "monitor",
+    "internal_tags_list": [
+      {
+        "id": 138924270005278,
+        "name": "card"
+      }
+    ],
+    "internal_tag_ids": [
+      "138924270005278"
+    ],
     "content_type_asset_preview": null,
     "metadata": {}
   }
