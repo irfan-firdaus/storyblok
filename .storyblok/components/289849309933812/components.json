@@ -4,7 +4,7 @@
     "display_name": null,
     "description": "Buttons are used to trigger a clear action. Use them for primary calls-to-action (CTAs) or for important links where the user is expected to do something next.",
     "created_at": "2026-01-22T14:08:19.534Z",
-    "updated_at": "2026-02-02T15:21:42.539Z",
+    "updated_at": "2026-02-02T16:02:47.790Z",
     "id": 136811722901797,
     "schema": {
       "text": {
@@ -62,7 +62,9 @@
         ],
         "default_value": "primary",
         "required": true,
-        "id": "2fV4LhNNSn-bVjM_ELzJSA"
+        "id": "2fV4LhNNSn-bVjM_ELzJSA",
+        "description": "Specify the Button variant.",
+        "tooltip": true
       },
       "size": {
         "type": "option",
@@ -86,7 +88,9 @@
           }
         ],
         "default_value": "medium",
-        "id": "rFhzulnxTaiz7GMq8Pqzcw"
+        "id": "rFhzulnxTaiz7GMq8Pqzcw",
+        "description": "Specify the Button size.",
+        "tooltip": true
       },
       "href": {
         "type": "multilink",
@@ -128,51 +132,7 @@
             "value": "add",
             "name": "add"
           }
-        ]
-      },
-      "iconPosition": {
-        "type": "option",
-        "pos": 10,
-        "use_uuid": true,
-        "options": [
-          {
-            "_uid": "e6987a44-885a-4fbb-b827-245825a6615d",
-            "name": "trailing",
-            "value": "trailing"
-          },
-          {
-            "_uid": "03e1f103-dad1-4a9e-a461-335ec76a1be1",
-            "value": "leading",
-            "name": "leading"
-          }
         ],
-        "default_value": "trailing",
-        "conditional_settings": [
-          {
-            "modifications": [
-              {
-                "required": true
-              }
-            ],
-            "rule_match": "any",
-            "rule_conditions": [
-              {
-                "validated_object": {
-                  "type": "field",
-                  "field_key": "icon",
-                  "field_attr": "value"
-                },
-                "validation": "not_empty",
-                "value": null
-              }
-            ]
-          }
-        ],
-        "id": "0SV1qLaVTtm7Sfq77MUsIw"
-      },
-      "ariaLabel": {
-        "type": "text",
-        "pos": 11,
         "conditional_settings": [
           {
             "modifications": [
@@ -194,9 +154,88 @@
             ]
           }
         ],
+        "description": "Provide an optional icon to be displayed alongside the text content.",
+        "tooltip": true
+      },
+      "iconPosition": {
+        "type": "option",
+        "pos": 10,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "e6987a44-885a-4fbb-b827-245825a6615d",
+            "name": "trailing",
+            "value": "trailing"
+          },
+          {
+            "_uid": "03e1f103-dad1-4a9e-a461-335ec76a1be1",
+            "value": "leading",
+            "name": "leading"
+          }
+        ],
+        "default_value": "",
+        "conditional_settings": [
+          {
+            "modifications": [
+              {
+                "required": true
+              }
+            ],
+            "rule_match": "any",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "icon",
+                  "field_attr": "value"
+                },
+                "validation": "not_empty",
+                "value": null
+              }
+            ]
+          }
+        ],
+        "id": "0SV1qLaVTtm7Sfq77MUsIw",
+        "description": "Specify the position for the icon.",
+        "translatable": false,
+        "tooltip": true
+      },
+      "ariaLabel": {
+        "type": "text",
+        "pos": 11,
+        "conditional_settings": [
+          {
+            "modifications": [
+              {
+                "required": true
+              }
+            ],
+            "rule_match": "any",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "text",
+                  "field_attr": "value"
+                },
+                "validation": "empty",
+                "value": null
+              },
+              {
+                "value": null,
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "icon",
+                  "field_attr": "value"
+                },
+                "validation": "not_empty"
+              }
+            ]
+          }
+        ],
         "id": "JxIP_5wxSTO-QG-e7vFKcw",
         "tooltip": true,
-        "description": "This will be required if the button has no text AND an icon is selected."
+        "description": "When a Button only displays an icon it must include an aria-label or aria-labelledby attribute. This is crucial for screen reader users, providing a descriptive name for the button's action."
       }
     },
     "image": null,
