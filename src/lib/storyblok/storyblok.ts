@@ -1,17 +1,21 @@
 import { apiPlugin, storyblokInit } from '@storyblok/react/rsc'
 
+import { Button } from '@/components/blocks/button'
 import { DownloadCard } from '@/components/blocks/download-card'
 import { Page } from '@/components/blocks/Page'
 import { Teaser } from '@/components/blocks/Teaser'
+import { Title } from '@/components/blocks/title'
 import { VideoCard } from '@/components/blocks/video-card'
 import { Fallback } from '@/components/fallback'
 
 export const storyblokComponents = {
     page: Page,
     teaser: Teaser,
+    button: Button,
+    title: Title,
     'download-card': DownloadCard,
-    'fallback-tester': Fallback,
     'video-card': VideoCard,
+    'fallback-tester': Fallback,
 }
 
 export const getStoryblokApi = (preview = false) => {

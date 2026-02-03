@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Footer",
+    "id": 140692475288182,
+    "uuid": "99b3a677-d974-419b-ba1d-28a2e8651c46",
+    "parent_id": null,
+    "parent_uuid": null
+  },
+  {
+    "name": "Global",
+    "id": 140692557650551,
+    "uuid": "67130823-4415-46e3-81dc-999ddbcc7f12",
+    "parent_id": null,
+    "parent_uuid": null
+  },
+  {
+    "name": "Header",
+    "id": 140692434139765,
+    "uuid": "812c9f1d-240f-4c31-906d-14e905a031a8",
+    "parent_id": null,
+    "parent_uuid": null
+  }
+]

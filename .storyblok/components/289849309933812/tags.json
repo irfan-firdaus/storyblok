@@ -13,5 +13,10 @@
     "name": "content",
     "id": 138924295253023,
     "object_type": "component"
+  },
+  {
+    "name": "text",
+    "id": 139301716995186,
+    "object_type": "component"
   }
 ]

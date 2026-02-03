@@ -1,0 +1,110 @@
+@layer components {
+    .base {
+        max-width: var(--ks-max-characters);
+    }
+
+    .brand {
+        color: var(--ks-color-primary-800);
+    }
+
+    .surface {
+        color: var(--ks-color-content-1);
+    }
+
+    .surface-inverse {
+        color: var(--ks-color-content-inverse);
+    }
+
+    .body-xs {
+        font: var(--ks-text-body-shorthand-xs);
+    }
+
+    .body-sm {
+        font: var(--ks-text-body-shorthand-sm);
+    }
+
+    .body-md {
+        font: var(--ks-text-body-shorthand-md);
+    }
+
+    .body-lg {
+        font: var(--ks-text-body-shorthand-lg);
+    }
+
+    .body-xl {
+        font: var(--ks-text-body-shorthand-xl);
+    }
+
+    .heading-xs {
+        font: var(--ks-text-heading-shorthand-xs);
+        letter-spacing: var(--ks-text-heading-spacing-sm);
+    }
+
+    .heading-sm {
+        font: var(--ks-text-heading-shorthand-sm);
+        letter-spacing: var(--ks-text-heading-spacing-sm);
+    }
+
+    .heading-md {
+        font: var(--ks-text-heading-shorthand-md);
+        letter-spacing: var(--ks-text-heading-spacing-md);
+    }
+
+    .heading-lg {
+        font: var(--ks-text-heading-shorthand-lg);
+        letter-spacing: var(--ks-text-heading-spacing-md);
+    }
+
+    .heading-xl {
+        font: var(--ks-text-heading-shorthand-xl);
+        letter-spacing: var(--ks-text-heading-spacing-lg);
+    }
+
+    .heading-2xl {
+        font: var(--ks-text-heading-shorthand-2xl);
+        letter-spacing: var(--ks-text-heading-spacing-lg);
+    }
+
+    .heading-3xl {
+        font: var(--ks-text-heading-shorthand-3xl);
+        letter-spacing: var(--ks-text-heading-spacing-lg);
+    }
+
+    @media (width < 768px) {
+        .heading-xs {
+            font: var(--ks-text-heading-shorthand-2xs);
+        }
+
+        .heading-sm {
+            font: var(--ks-text-heading-shorthand-xs);
+        }
+
+        .heading-md {
+            font: var(--ks-text-heading-shorthand-sm);
+        }
+
+        .heading-lg {
+            font: var(--ks-text-heading-shorthand-md);
+        }
+
+        .heading-xl {
+            font: var(--ks-text-heading-shorthand-lg);
+        }
+
+        .heading-2xl {
+            font: var(--ks-text-heading-shorthand-xl);
+        }
+
+        .heading-3xl {
+            font: var(--ks-text-heading-shorthand-2xl);
+        }
+    }
+
+    .body-xs.bold,
+    .body-sm.bold,
+    .body-md.bold,
+    .body-lg.bold,
+    .body-xl.bold {
+        font-weight: var(--ks-font-weight-bold);
+    }
+}

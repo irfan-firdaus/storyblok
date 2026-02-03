@@ -1,10 +1,5 @@
 import { cva, type VariantProps } from 'class-variance-authority'
-import {
-    type ComponentPropsWithRef,
-    ElementType,
-    Fragment,
-    ReactElement,
-} from 'react'
+import { type ComponentPropsWithRef, ElementType, ReactElement } from 'react'
 
 import { Loading } from '@/components/utility/loading'
 import { cn } from '@/utils/cn'
@@ -67,12 +62,8 @@ export const Button = <T extends ElementType = 'button'>({
     const Element = as || 'button'
 
     const buttonContent = [
-        icon ? <Fragment key="icon">{icon}</Fragment> : null,
-        children && (
-            <span key="text" className={styles.text}>
-                {children}
-            </span>
-        ),
+        icon,
+        children && <span className={styles.text}>{children}</span>,
     ].filter(Boolean)
 
     if (iconPosition === 'trailing') {

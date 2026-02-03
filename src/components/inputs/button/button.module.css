@@ -16,10 +16,10 @@
         text-decoration: none;
         text-transform: uppercase;
         transition:
-                background-color var(--ks-transition-hover)
+            background-color var(--ks-transition-hover)
                 var(--ks-transition-ease-out),
-                color var(--ks-transition-hover) var(--ks-transition-ease-out),
-                box-shadow var(--ks-transition-hover) var(--ks-transition-ease-out);
+            color var(--ks-transition-hover) var(--ks-transition-ease-out),
+            box-shadow var(--ks-transition-hover) var(--ks-transition-ease-out);
 
         &::before {
             border-radius: var(--ks-border-radius-circular);
@@ -63,7 +63,7 @@
             justify-content: flex-start;
             opacity: 0;
             transition: opacity var(--ks-transition-hover)
-            var(--ks-transition-ease-out);
+                var(--ks-transition-ease-out);
         }
 
         .content {
@@ -75,7 +75,7 @@
             justify-content: flex-start;
             opacity: 1;
             transition: opacity var(--ks-transition-hover)
-            var(--ks-transition-ease-out);
+                var(--ks-transition-ease-out);
         }
     }
 
@@ -88,7 +88,7 @@
 
         &:focus-visible::before {
             box-shadow: 0 0 0 var(--ks-border-width-thickest)
-            var(--ks-focus-ring-outline-color-outer);
+                var(--ks-focus-ring-outline-color-outer);
         }
 
         &:disabled {
@@ -112,7 +112,7 @@
 
         &:focus-visible::before {
             box-shadow: 0 0 0 var(--ks-border-width-thickest)
-            var(--ks-focus-ring-outline-color-outer);
+                var(--ks-focus-ring-outline-color-outer);
         }
 
         &:not(:disabled):hover {
@@ -130,7 +130,7 @@
 
         &:focus-visible::before {
             box-shadow: 0 0 0 var(--ks-border-width-thickest)
-            var(--ks-color-blue-500-50);
+                var(--ks-color-blue-500-50);
         }
 
         &:not(:disabled):hover {
@@ -145,7 +145,7 @@
 
         &:focus-visible::before {
             box-shadow: 0 0 0 var(--ks-border-width-thickest)
-            var(--ks-color-blue-500-50);
+                var(--ks-color-blue-500-50);
         }
 
         &:disabled {
