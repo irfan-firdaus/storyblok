@@ -1,0 +1,85 @@
+@layer components {
+    .base {
+        align-items: center;
+        border-radius: var(--ks-border-radius-sm);
+        color: var(--ks-color-primary-800);
+        container-type: inline-size;
+        display: flex;
+        height: 100%;
+        position: relative;
+    }
+
+    .content {
+        display: flex;
+        flex-direction: column;
+        gap: var(--ks-spacing-sm);
+        padding: var(--ks-spacing-md) var(--ks-spacing-sm);
+
+        @container (width >= 368px) {
+            padding: var(--ks-spacing-lg);
+        }
+    }
+
+    .dot {
+        background-color: var(--ks-color-primary-800);
+        border-radius: var(--ks-border-radius-circular);
+        display: block;
+        height: var(--ks-size-2);
+        width: var(--ks-size-2);
+    }
+
+    .heading {
+        align-items: center;
+        display: flex;
+        font-family: var(--ks-font-family-bold);
+        font-size: var(--ks-text-desktop-body-size-xs);
+        gap: var(--ks-spacing-3xs);
+        letter-spacing: var(--ks-text-button-spacing-md);
+        line-height: var(--ks-line-height-none);
+        text-transform: uppercase;
+    }
+
+    .title {
+        font: var(--ks-text-heading-shorthand-xl);
+        letter-spacing: var(--ks-text-heading-spacing-sm);
+        max-width: var(--ks-max-heading-characters);
+
+        @container (width >= 468px) {
+            font: var(--ks-text-heading-shorthand-2xl);
+            letter-spacing: var(--ks-text-heading-spacing-md);
+        }
+
+        a {
+            color: inherit;
+        }
+    }
+
+    .lead-text {
+        font: var(--ks-text-body-shorthand-lg);
+
+        @container (width >= 468px) {
+            font: var(--ks-text-body-shorthand-xl);
+        }
+    }
+
+    .text {
+        display: flex;
+        flex-direction: column;
+        font: var(--ks-text-body-shorthand-lg);
+        gap: var(--ks-spacing-sm);
+
+        @container (width >= 468px) {
+            font: var(--ks-text-body-shorthand-md);
+        }
+    }
+
+    /* Variants */
+
+    .transparent {
+        background-color: transparent;
+    }
+
+    .neutral {
+        background-color: var(--ks-color-neutral-100);
+    }
+}

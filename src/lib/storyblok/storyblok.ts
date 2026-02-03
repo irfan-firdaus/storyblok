@@ -4,6 +4,7 @@ import { Button } from '@/components/blocks/button'
 import { DownloadCard } from '@/components/blocks/download-card'
 import { Page } from '@/components/blocks/Page'
 import { Teaser } from '@/components/blocks/Teaser'
+import { TextCard } from '@/components/blocks/text-card'
 import { Title } from '@/components/blocks/title'
 import { VideoCard } from '@/components/blocks/video-card'
 import { Fallback } from '@/components/fallback'
@@ -13,6 +14,7 @@ export const storyblokComponents = {
     teaser: Teaser,
     button: Button,
     title: Title,
+    'text-card': TextCard,
     'download-card': DownloadCard,
     'video-card': VideoCard,
     'fallback-tester': Fallback,

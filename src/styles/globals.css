@@ -335,7 +335,8 @@
         --ks-text-heading-spacing-lg: var(--ks-font-spacing-condensed-1-5);
 
         /* Max Characters */
-        --ks-max-characters: min(100%, 75ch);
+        --ks-max-text-characters: min(100%, 75ch);
+        --ks-max-heading-characters: min(100%, 22ch);
 
         /* Font Families */
         --ks-font-family-light: 'brown-pro-light', sans-serif;
@@ -405,57 +406,57 @@
 
         /* Body Shorthands */
         --ks-text-body-shorthand-2xs: var(--ks-font-weight-regular)
-            var(--ks-text-body-size-2xs) / var(--ks-line-height-normal)
-            var(--ks-font-family-regular);
+        var(--ks-text-body-size-2xs) / var(--ks-line-height-normal)
+        var(--ks-font-family-regular);
         --ks-text-body-shorthand-xs: var(--ks-font-weight-regular)
-            var(--ks-text-body-size-xs) / var(--ks-line-height-normal)
-            var(--ks-font-family-regular);
+        var(--ks-text-body-size-xs) / var(--ks-line-height-normal)
+        var(--ks-font-family-regular);
         --ks-text-body-shorthand-sm: var(--ks-font-weight-regular)
-            var(--ks-text-body-size-sm) / var(--ks-line-height-normal)
-            var(--ks-font-family-regular);
+        var(--ks-text-body-size-sm) / var(--ks-line-height-normal)
+        var(--ks-font-family-regular);
         --ks-text-body-shorthand-md: var(--ks-font-weight-regular)
-            var(--ks-text-body-size-md) / var(--ks-line-height-normal)
-            var(--ks-font-family-regular);
+        var(--ks-text-body-size-md) / var(--ks-line-height-normal)
+        var(--ks-font-family-regular);
         --ks-text-body-shorthand-lg: var(--ks-font-weight-regular)
-            var(--ks-text-body-size-lg) / var(--ks-line-height-normal)
-            var(--ks-font-family-regular);
+        var(--ks-text-body-size-lg) / var(--ks-line-height-normal)
+        var(--ks-font-family-regular);
         --ks-text-body-shorthand-xl: var(--ks-font-weight-regular)
-            var(--ks-text-body-size-xl) / var(--ks-line-height-normal)
-            var(--ks-font-family-regular);
+        var(--ks-text-body-size-xl) / var(--ks-line-height-normal)
+        var(--ks-font-family-regular);
 
         /* Heading Shorthands */
         --ks-text-heading-shorthand-xs: var(--ks-font-weight-regular)
-            var(--ks-text-heading-size-xs) / var(--ks-line-height-tight)
-            var(--ks-font-family-regular);
+        var(--ks-text-heading-size-xs) / var(--ks-line-height-tight)
+        var(--ks-font-family-regular);
         --ks-text-heading-shorthand-sm: var(--ks-font-weight-regular)
-            var(--ks-text-heading-size-sm) / var(--ks-line-height-tight)
-            var(--ks-font-family-regular);
+        var(--ks-text-heading-size-sm) / var(--ks-line-height-tight)
+        var(--ks-font-family-regular);
         --ks-text-heading-shorthand-md: var(--ks-font-weight-regular)
-            var(--ks-text-heading-size-md) / var(--ks-line-height-tight)
-            var(--ks-font-family-regular);
+        var(--ks-text-heading-size-md) / var(--ks-line-height-tight)
+        var(--ks-font-family-regular);
         --ks-text-heading-shorthand-lg: var(--ks-font-weight-regular)
-            var(--ks-text-heading-size-lg) / var(--ks-line-height-tight)
-            var(--ks-font-family-regular);
+        var(--ks-text-heading-size-lg) / var(--ks-line-height-tight)
+        var(--ks-font-family-regular);
         --ks-text-heading-shorthand-xl: var(--ks-font-weight-regular)
-            var(--ks-text-heading-size-xl) / var(--ks-line-height-tight)
-            var(--ks-font-family-regular);
+        var(--ks-text-heading-size-xl) / var(--ks-line-height-tight)
+        var(--ks-font-family-regular);
         --ks-text-heading-shorthand-2xl: var(--ks-font-weight-regular)
-            var(--ks-text-heading-size-2xl) / var(--ks-line-height-tight)
-            var(--ks-font-family-regular);
+        var(--ks-text-heading-size-2xl) / var(--ks-line-height-tight)
+        var(--ks-font-family-regular);
         --ks-text-heading-shorthand-3xl: var(--ks-font-weight-regular)
-            var(--ks-text-heading-size-3xl) / var(--ks-line-height-tight)
-            var(--ks-font-family-regular);
+        var(--ks-text-heading-size-3xl) / var(--ks-line-height-tight)
+        var(--ks-font-family-regular);
 
         /* Button Shorthands */
         --ks-text-button-shorthand-sm: var(--ks-font-weight-regular)
-            var(--ks-text-button-size-sm) / var(--ks-line-height-tight)
-            var(--ks-font-family-regular);
+        var(--ks-text-button-size-sm) / var(--ks-line-height-tight)
+        var(--ks-font-family-regular);
         --ks-text-button-shorthand-md: var(--ks-font-weight-regular)
-            var(--ks-text-button-size-md) / var(--ks-line-height-tight)
-            var(--ks-font-family-regular);
+        var(--ks-text-button-size-md) / var(--ks-line-height-tight)
+        var(--ks-font-family-regular);
         --ks-text-button-shorthand-lg: var(--ks-font-weight-regular)
-            var(--ks-text-button-size-lg) / var(--ks-line-height-tight)
-            var(--ks-font-family-regular);
+        var(--ks-text-button-size-lg) / var(--ks-line-height-tight)
+        var(--ks-font-family-regular);
     }
 
     @media screen and (width >= 768px) {
@@ -497,9 +498,9 @@
 
     .focus-ring:focus-visible::after {
         box-shadow:
-            0 0 0 var(--ks-border-width-base)
+                0 0 0 var(--ks-border-width-base)
                 var(--ks-focus-ring-outline-color-inner),
-            0 0 0 var(--ks-border-width-thickest)
+                0 0 0 var(--ks-border-width-thickest)
                 var(--ks-focus-ring-outline-color-outer);
         left: calc(var(--ks-border-width-base) * -1);
         padding: var(--ks-border-width-base);

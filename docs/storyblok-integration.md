@@ -24,7 +24,9 @@ To maintain consistency across the projects, we follow a unidirectional flow fro
 
 ### Sharing Storyblok schema across environments
 
-Coming soon...
+#### Sharing a single component
+- `storyblok components push <component> --space <target_space> --from <source_space>`
+- Example sharing the 'download-card': `storyblok components push 'download-card' --space 289894257731449 --from $STORYBLOK_SPACE_ID`
 
 ### Naming conventions
 

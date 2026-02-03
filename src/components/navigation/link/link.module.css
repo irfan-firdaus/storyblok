@@ -1,0 +1,76 @@
+@layer components {
+    .base {
+        --focus-ring-radius: var(--ks-border-radius-sm);
+
+        align-items: center;
+        color: var(--ks-color-neutral-900);
+        display: inline-flex;
+        gap: var(--ks-spacing-3xs);
+        outline: 0 solid var(--ks-color-blue-500);
+        position: relative;
+        transition: color var(--ks-transition-hover)
+            var(--ks-transition-ease-out);
+
+        &:not(.disabled) {
+            cursor: pointer;
+            text-decoration-thickness: var(--ks-border-width-thin);
+        }
+
+        &.disabled {
+            color: var(--ks-color-neutral-300);
+            cursor: not-allowed;
+            text-decoration-thickness: var(--ks-border-width-thin);
+        }
+
+        &:hover:not(.disabled) {
+            text-decoration: none;
+        }
+
+        &:not(.underline) {
+            text-decoration: none;
+        }
+
+        &:focus-visible,
+        &:active {
+            border-radius: var(--ks-border-radius-sm);
+            outline: var(--ks-border-width-base) solid var(--ks-color-blue-500);
+            outline-offset: var(--ks-size-0-25);
+        }
+
+        &:active {
+            transition: var(--ks-transition-hover) outline
+                var(--ks-transition-ease-in-out);
+        }
+    }
+
+    /* Variants */
+
+    .primary {
+        color: var(--ks-color-blue-500);
+    }
+
+    .inverse {
+        color: var(--ks-color-blue-300);
+
+        &.disabled {
+            color: var(--ks-color-neutral-500);
+        }
+    }
+
+    .underline {
+        text-decoration: underline;
+        text-underline-offset: var(--ks-spacing-4xs);
+    }
+
+    .with-icon {
+        align-items: center;
+        display: flex;
+        gap: var(--ks-spacing-2xs);
+    }
+
+    .icon {
+        display: block;
+        height: var(--ks-size-6);
+        width: var(--ks-size-6);
+    }
+}
