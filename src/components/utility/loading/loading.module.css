@@ -1,0 +1,40 @@
+@layer components {
+    .base {
+        --loading-border-color: var(--ks-color-neutral-500);
+
+        animation: rotation 1s linear infinite;
+        border: var(--ks-border-width-thin) solid currentcolor;
+        border-bottom-color: transparent;
+        border-radius: 50%;
+        box-sizing: border-box;
+        display: block;
+    }
+
+    .small {
+        border-width: var(--ks-border-width-base);
+        height: var(--ks-size-4);
+        width: var(--ks-size-4);
+    }
+
+    .medium {
+        border-width: var(--ks-border-width-thick);
+        height: var(--ks-size-12);
+        width: var(--ks-size-12);
+    }
+
+    .large {
+        border-width: var(--ks-border-width-thick);
+        height: var(--ks-size-16);
+        width: var(--ks-size-16);
+    }
+
+    @keyframes rotation {
+        0% {
+            transform: rotate(0deg);
+        }
+
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+}

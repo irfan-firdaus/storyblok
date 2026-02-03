@@ -5,13 +5,26 @@ export interface Button {
   text?: string;
   variant: "" | "primary" | "secondary" | "surface" | "inverted";
   size?: "" | "small" | "medium" | "large";
-  href?: Exclude<StoryblokMultilink, {linktype?: "asset"}>;
-  submitting?: boolean;
-  submittingText?: string;
+  href: Exclude<StoryblokMultilink, {linktype?: "asset"}>;
   icon?: "" | "arrow" | "add";
   iconPosition?: "" | "trailing" | "leading";
   ariaLabel?: string;
   component: "button";
+  _uid: string;
+  [k: string]: unknown;
+}
+
+export interface ContentCard {
+  variant?: "white" | "blue" | "neutral" | "transparent";
+  image?: StoryblokAsset;
+  heading?: string;
+  title?: string;
+  title_as: "h1" | "h2" | "h3" | "h4" | "h5" | "text";
+  link?: Exclude<StoryblokMultilink, {linktype?: "email"} | {linktype?: "asset"}>;
+  text?: string;
+  text_as: "h1" | "h2" | "h3" | "h4" | "h5" | "text";
+  cta?: Button[];
+  component: "content-card";
   _uid: string;
   [k: string]: unknown;
 }
@@ -37,8 +50,56 @@ export interface FallbackTester {
   [k: string]: unknown;
 }
 
+export interface Footer {
+  component: "footer";
+  _uid: string;
+  [k: string]: unknown;
+}
+
+export interface GlobalSettings {
+  logo_header?: Logo[];
+  logo_footer?: Logo[];
+  title_footer?: string;
+  copyright_text?: string;
+  component: "global-settings";
+  _uid: string;
+  [k: string]: unknown;
+}
+
+export interface Logo {
+  light?: StoryblokAsset;
+  dark?: StoryblokAsset;
+  small?: "" | "small" | "medium" | "large";
+  variant?: "" | "light" | "dark";
+  lazy_loading?: "" | "lazy" | "eager";
+  component: "logo";
+  _uid: string;
+  [k: string]: unknown;
+}
+
+export interface MegaMenu {
+  menu_items?: MenuLink[];
+  component: "mega-menu";
+  _uid: string;
+  [k: string]: unknown;
+}
+
 export interface Page {
-  body?: (Button | DownloadCard | FallbackTester | Page | Teaser | Title | VideoCard)[];
+  body?: (
+    | Button
+    | ContentCard
+    | DownloadCard
+    | FallbackTester
+    | Footer
+    | GlobalSettings
+    | Logo
+    | MegaMenu
+    | Page
+    | Teaser
+    | TextCard
+    | Title
+    | VideoCard
+  )[];
   seo?: unknown;
   component: "page";
   _uid: string;
@@ -48,6 +109,19 @@ export interface Page {
 export interface Teaser {
   headline?: string;
   component: "teaser";
+  _uid: string;
+  [k: string]: unknown;
+}
+
+export interface TextCard {
+  heading?: string;
+  title?: string;
+  title_as: "h1" | "h2" | "h3" | "h4" | "h5" | "text";
+  link?: Exclude<StoryblokMultilink, {linktype?: "email"} | {linktype?: "asset"}>;
+  lead_text?: string;
+  text?: string;
+  cta?: Button[];
+  component: "text-card";
   _uid: string;
   [k: string]: unknown;
 }
@@ -79,9 +153,9 @@ export interface Title {
 export interface VideoCard {
   source: StoryblokAsset;
   autoplay?: boolean;
-  progressLabel?: string;
-  playLabel?: string;
-  muteLabel?: string;
+  progressLabel: string;
+  playLabel: string;
+  muteLabel: string;
   variant?: "" | "simple" | "detailed";
   fullscreenLabel?: string;
   component: "video-card";
@@ -89,4 +163,4 @@ export interface VideoCard {
   [k: string]: unknown;
 }
 
-export type ContentType = FallbackTester | Page;
+export type ContentType = FallbackTester | GlobalSettings | Page;

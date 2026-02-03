@@ -1,0 +1,40 @@
+@layer preflight {
+    .base {
+        display: flex;
+    }
+}
+
+@layer components {
+    /* Sizes */
+
+    .extra-small {
+        gap: var(--ks-spacing-xs);
+    }
+
+    .small {
+        gap: var(--ks-spacing-sm);
+    }
+
+    .medium {
+        gap: var(--ks-spacing-md);
+    }
+
+    .large {
+        gap: var(--ks-spacing-lg);
+    }
+
+    .extra-large {
+        gap: var(--ks-spacing-xl);
+    }
+
+    /* Direction */
+
+    .row {
+        align-items: center;
+        flex-direction: row;
+    }
+
+    .column {
+        flex-direction: column;
+    }
+}
