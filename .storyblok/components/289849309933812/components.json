@@ -256,6 +256,130 @@
     "metadata": {}
   },
   {
+    "name": "contact-card",
+    "display_name": null,
+    "description": "Contact Card displays key contact information for a person or organization in a compact, scannable format.",
+    "created_at": "2026-02-03T11:39:03.090Z",
+    "updated_at": "2026-02-03T13:21:59.398Z",
+    "id": 141021770104556,
+    "schema": {
+      "heading": {
+        "type": "text",
+        "pos": 0,
+        "id": "tM7Ba7QaQUGQdopbu62Q8A"
+      },
+      "image": {
+        "type": "asset",
+        "pos": 1,
+        "filetypes": [
+          "images"
+        ],
+        "id": "y7O-D8d-QnasW2zT4OJOyA"
+      },
+      "name": {
+        "type": "text",
+        "pos": 2,
+        "id": "e46j8iJATBihu7v08o81ZQ",
+        "required": true
+      },
+      "position": {
+        "type": "text",
+        "pos": 3,
+        "id": "GEacotsYRiKHFrudOFFhnA",
+        "conditional_settings": [
+          {
+            "modifications": [
+              {
+                "display": "hide"
+              }
+            ],
+            "rule_match": "any",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "name",
+                  "field_attr": "value"
+                },
+                "validation": "empty",
+                "value": null
+              }
+            ]
+          }
+        ]
+      },
+      "quote": {
+        "type": "text",
+        "pos": 4,
+        "id": "GKT9ZcRNTlqEAay8QA9pbg"
+      },
+      "variant": {
+        "type": "option",
+        "pos": 5,
+        "use_uuid": true,
+        "id": "WTNwtokSQjSHpe20IjCIJQ",
+        "options": [
+          {
+            "_uid": "6266b3f2-089f-44b6-acf2-2fad76cf6479",
+            "name": "transparent",
+            "value": "transparent"
+          },
+          {
+            "_uid": "4b658c33-bb73-44ee-b868-5b3a0df0ef3e",
+            "value": "neutral",
+            "name": "neutral"
+          },
+          {
+            "_uid": "f4edb39b-fe6f-4493-a700-ef04edc1093c",
+            "value": "blue",
+            "name": "blue"
+          }
+        ],
+        "default_value": "transparent"
+      },
+      "cta": {
+        "type": "bloks",
+        "pos": 6,
+        "maximum": 1,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "button"
+        ],
+        "component_denylist": [],
+        "component_group_whitelist": [],
+        "component_group_denylist": [],
+        "component_tag_whitelist": [],
+        "component_tag_denylist": [],
+        "id": "gQjTgqKiQcqimKzfCG5q8w",
+        "minimum": 0,
+        "default_value": ""
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "contact-card",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-lavender)",
+    "icon": "message-square",
+    "internal_tags_list": [
+      {
+        "id": 138924270005278,
+        "name": "card"
+      }
+    ],
+    "internal_tag_ids": [
+      "138924270005278"
+    ],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
     "name": "content-card",
     "display_name": null,
     "description": "Content Card",
@@ -646,13 +770,38 @@
     "metadata": {}
   },
   {
-    "name": "footer",
+    "name": "footer-navigation-group",
     "display_name": null,
     "description": "",
-    "created_at": "2026-02-02T18:24:29.327Z",
-    "updated_at": "2026-02-02T18:24:29.327Z",
-    "id": 140767515967722,
-    "schema": {},
+    "created_at": "2026-02-03T12:10:40.005Z",
+    "updated_at": "2026-02-03T12:52:41.971Z",
+    "id": 141029539876752,
+    "schema": {
+      "title": {
+        "type": "bloks",
+        "pos": 0,
+        "id": "gzyvX65sSOOG_LGhwCmNPA",
+        "tooltip": true,
+        "description": "Title shown as a heading on top of the group section.",
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "title"
+        ],
+        "component_denylist": []
+      },
+      "footer_navigation_link": {
+        "type": "bloks",
+        "pos": 1,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "footer-navigation-link"
+        ],
+        "component_denylist": [],
+        "id": "5V11w7T3Qt63DjLe3ZvQoQ"
+      }
+    },
     "image": null,
     "preview_field": null,
     "is_root": false,
@@ -660,7 +809,43 @@
     "is_nestable": true,
     "all_presets": [],
     "preset_id": null,
-    "real_name": "footer",
+    "real_name": "footer-navigation-group",
+    "component_group_uuid": "99b3a677-d974-419b-ba1d-28a2e8651c46",
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "footer-navigation-link",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-02-03T12:11:26.853Z",
+    "updated_at": "2026-02-03T12:31:22.809Z",
+    "id": 141029731766162,
+    "schema": {
+      "label": {
+        "type": "text",
+        "pos": 0,
+        "id": "xsX3rfVAS6KaIq0EUkMtaQ"
+      },
+      "url": {
+        "type": "multilink",
+        "pos": 1,
+        "id": "cWRZHttDTomM_zvb5v_ZGg",
+        "allow_target_blank": true
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "footer-navigation-link",
     "component_group_uuid": "99b3a677-d974-419b-ba1d-28a2e8651c46",
     "color": null,
     "icon": null,
@@ -674,12 +859,51 @@
     "display_name": null,
     "description": "",
     "created_at": "2026-02-02T10:08:27.561Z",
-    "updated_at": "2026-02-02T18:18:51.462Z",
+    "updated_at": "2026-02-03T12:48:02.231Z",
     "id": 140645611779144,
     "schema": {
-      "logo_header": {
+      "logo_footer": {
         "type": "bloks",
         "pos": 0,
+        "id": "I_hjNyIkQ_qWA_y4XuAZbQ",
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "logo"
+        ],
+        "component_denylist": [],
+        "maximum": 1
+      },
+      "footer_title": {
+        "type": "text",
+        "pos": 1,
+        "id": "6f5duKxJS4ip7L1yl_JPtw",
+        "tooltip": true,
+        "description": "Footer title that can be used in various sections of the footer. An example is \"Kingspan [Division Name].\" By design it is used as a part of the copyright text at the bottom."
+      },
+      "footer_navigation": {
+        "type": "bloks",
+        "pos": 2,
+        "id": "NjECfVUyRPm6WShpDeTK2w",
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "footer-navigation-group"
+        ],
+        "component_denylist": [],
+        "tooltip": true,
+        "description": "Footer navigation is a parent to footer columns."
+      },
+      "copyright_text": {
+        "type": "text",
+        "pos": 3,
+        "id": "027RMsOATimXRLIJ1BHWyg",
+        "tooltip": true,
+        "description": "Copyright text that goes at the bottom of the footer. For example, \"All rights reserved.\""
+      },
+      "logo_header": {
+        "type": "bloks",
+        "pos": 4,
         "conditional_settings": [],
         "restrict_type": "",
         "restrict_components": true,
@@ -695,7 +919,7 @@
         "keys": [
           "logo_header"
         ],
-        "pos": 1,
+        "pos": 5,
         "type": "tab",
         "id": "rTcfEsMJSnWcy96IgfJfVQ"
       },
@@ -703,34 +927,13 @@
         "display_name": "Footer",
         "keys": [
           "logo_footer",
-          "title_footer",
-          "copyright_text"
+          "footer_title",
+          "copyright_text",
+          "footer_navigation"
         ],
-        "pos": 2,
+        "pos": 6,
         "type": "tab",
         "id": "-SOsmYOPRmOG3jVZvTwEwA"
-      },
-      "logo_footer": {
-        "type": "bloks",
-        "pos": 3,
-        "id": "I_hjNyIkQ_qWA_y4XuAZbQ",
-        "restrict_type": "",
-        "restrict_components": true,
-        "component_whitelist": [
-          "logo"
-        ],
-        "component_denylist": [],
-        "maximum": 1
-      },
-      "title_footer": {
-        "type": "text",
-        "pos": 4,
-        "id": "6f5duKxJS4ip7L1yl_JPtw"
-      },
-      "copyright_text": {
-        "type": "text",
-        "pos": 5,
-        "id": "027RMsOATimXRLIJ1BHWyg"
       }
     },
     "image": null,
@@ -754,7 +957,7 @@
     "display_name": null,
     "description": "",
     "created_at": "2026-02-02T13:22:46.156Z",
-    "updated_at": "2026-02-02T13:42:40.822Z",
+    "updated_at": "2026-02-03T09:35:23.724Z",
     "id": 140693365382096,
     "schema": {
       "light": {
@@ -764,7 +967,8 @@
         "filetypes": [
           "images"
         ],
-        "description": "Light logo image"
+        "description": "Light logo image",
+        "tooltip": true
       },
       "dark": {
         "type": "asset",
@@ -773,7 +977,8 @@
           "images"
         ],
         "id": "30-fNs8aQV6oNeSXc5-qUg",
-        "description": "Dark logo image"
+        "description": "Dark logo image",
+        "tooltip": true
       },
       "tab-4a99d4a5-0936-40f5-957d-424784e69a21": {
         "display_name": "Variant",
@@ -818,7 +1023,8 @@
         ],
         "default_value": "medium",
         "id": "PnSJiVsuR5miHE8e2uvceA",
-        "description": "Specify the size of the Logo. Defaults to medium."
+        "description": "Specify the size of the Logo. Defaults to medium.",
+        "tooltip": true
       },
       "variant": {
         "type": "option",
@@ -838,7 +1044,8 @@
         ],
         "default_value": "light",
         "description": "Specify the variant of the Logo. Defaults to light.",
-        "id": "hQZAQMBsTH68omdbgUDYRQ"
+        "id": "hQZAQMBsTH68omdbgUDYRQ",
+        "tooltip": true
       },
       "lazy_loading": {
         "type": "option",
@@ -858,7 +1065,8 @@
         ],
         "default_value": "eager",
         "description": "Lazy or eager loading of logo image. Since this is a logo, the default option is eager.",
-        "id": "7xwRPFHSQOS1NHoKA3LwkQ"
+        "id": "7xwRPFHSQOS1NHoKA3LwkQ",
+        "tooltip": true
       }
     },
     "image": null,
@@ -984,22 +1192,45 @@
     "display_name": null,
     "description": "",
     "created_at": "2026-01-29T15:00:18.938Z",
-    "updated_at": "2026-01-29T16:07:24.929Z",
+    "updated_at": "2026-02-03T12:44:38.825Z",
     "id": 139301760777684,
     "schema": {
+      "variant": {
+        "type": "option",
+        "pos": 0,
+        "use_uuid": true,
+        "required": true,
+        "options": [
+          {
+            "_uid": "9ad3fb65-f801-419a-b2ea-307f9807d161",
+            "name": "transparent",
+            "value": "transparent"
+          },
+          {
+            "_uid": "8ee25ec3-3b59-4094-b5c3-4e13c8cde8c6",
+            "value": "neutral",
+            "name": "neutral"
+          }
+        ],
+        "exclude_empty_option": true,
+        "default_value": "transparent",
+        "id": "mcC42twLQnqzHPwCee2MXw"
+      },
       "heading": {
         "type": "text",
-        "pos": 0,
-        "id": "AEWKu3ABRZOXvn8m-Gcy5Q"
+        "pos": 1,
+        "id": "AEWKu3ABRZOXvn8m-Gcy5Q",
+        "required": false
       },
       "title": {
         "type": "text",
-        "pos": 1,
-        "id": "mSRAIyglTn-CmTgSMb5uaA"
+        "pos": 2,
+        "id": "mSRAIyglTn-CmTgSMb5uaA",
+        "required": false
       },
       "title_as": {
         "type": "option",
-        "pos": 2,
+        "pos": 3,
         "use_uuid": true,
         "id": "ITH-AUMwS4SbUWUWl649rA",
         "options": [
@@ -1040,7 +1271,7 @@
       },
       "link": {
         "type": "multilink",
-        "pos": 3,
+        "pos": 4,
         "allow_target_blank": true,
         "show_anchor": true,
         "description": "Link on the Title",
@@ -1048,17 +1279,17 @@
       },
       "lead_text": {
         "type": "text",
-        "pos": 4,
+        "pos": 5,
         "id": "SN97xAsCTti6If6XVJEnoQ"
       },
       "text": {
         "type": "text",
-        "pos": 5,
+        "pos": 6,
         "id": "rjkxoRPoTa-7Ls0uVl5_hA"
       },
       "cta": {
         "type": "bloks",
-        "pos": 6,
+        "pos": 7,
         "id": "W3IIfrGPQSm5NKqC8wJnvQ",
         "conditional_settings": [],
         "minimum": 0,

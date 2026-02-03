@@ -37,16 +37,20 @@ export const ContentCard = ({ blok }: ContentCardProps) => {
                 </BaseContentCard.Image>
             )}
             <BaseContentCard.Body>
-                <BaseContentCard.Heading>
-                    {blok.heading}
-                </BaseContentCard.Heading>
-                <BaseContentCard.Title as={titleAs}>
-                    {blok.link?.url ? (
-                        <Link blokLink={blok.link}>{blok.title}</Link>
-                    ) : (
-                        blok.title
-                    )}
-                </BaseContentCard.Title>
+                {blok.heading && (
+                    <BaseContentCard.Heading>
+                        {blok.heading}
+                    </BaseContentCard.Heading>
+                )}
+                {blok.title && (
+                    <BaseContentCard.Title as={titleAs}>
+                        {blok.link?.url ? (
+                            <Link blokLink={blok.link}>{blok.title}</Link>
+                        ) : (
+                            blok.title
+                        )}
+                    </BaseContentCard.Title>
+                )}
                 <BaseContentCard.Text as={textAs}>
                     {blok.text}
                 </BaseContentCard.Text>

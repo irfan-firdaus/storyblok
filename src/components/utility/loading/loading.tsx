@@ -19,8 +19,7 @@ const loadingVariants = cva(styles.base, {
 })
 
 interface LoadingProps
-    extends VariantProps<typeof loadingVariants>,
-        ComponentPropsWithRef<'div'> {
+    extends VariantProps<typeof loadingVariants>, ComponentPropsWithRef<'div'> {
     label?: string
 }
 

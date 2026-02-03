@@ -48,7 +48,8 @@ export function resolveLink(link?: StoryblokMultilink): ResolvedLink {
 
         case 'url': {
             // External URL - use regular anchor tag
-            const isExternal = target === '_blank' || isExternalUrl(resolvedUrl)
+            const isExternal =
+                target === '_blank' || isExternalUrl(resolvedUrl)
             return {
                 as: 'a',
                 href: `${resolvedUrl}${anchorSuffix}`,
