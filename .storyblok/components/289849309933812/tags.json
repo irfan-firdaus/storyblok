@@ -1,0 +1,22 @@
+[
+  {
+    "name": "download",
+    "id": 138924255857693,
+    "object_type": "component"
+  },
+  {
+    "name": "card",
+    "id": 138924270005278,
+    "object_type": "component"
+  },
+  {
+    "name": "content",
+    "id": 138924295253023,
+    "object_type": "component"
+  },
+  {
+    "name": "text",
+    "id": 139301716995186,
+    "object_type": "component"
+  }
+]

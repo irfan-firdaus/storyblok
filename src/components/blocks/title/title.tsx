@@ -1,6 +1,4 @@
-import type { SbBlokData } from '@storyblok/react/rsc'
-import { storyblokEditable } from '@storyblok/react/rsc'
-
+import { sbEditable } from '@/lib/storyblok/helpers'
 import type { Title as TitleBlok } from '@/storyblok-types'
 import { cn } from '@/utils/cn'
 
@@ -36,7 +34,7 @@ export const Title = ({ blok }: TitleProps) => {
 
     return (
         <Tag
-            {...storyblokEditable(blok as SbBlokData)}
+            {...sbEditable(blok)}
             className={cn(
                 styles.base,
                 blok.size ? sizeStyles[blok.size] : styles['body-md'],

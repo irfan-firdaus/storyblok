@@ -4,6 +4,7 @@ import { Button } from '@/components/blocks/button'
 import { Page } from '@/components/blocks/Page'
 import { Teaser } from '@/components/blocks/Teaser'
 import { Title } from '@/components/blocks/title'
+import { VideoCard } from '@/components/blocks/video-card'
 import { Fallback } from '@/components/fallback'
 
 export const storyblokComponents = {
@@ -11,6 +12,7 @@ export const storyblokComponents = {
     teaser: Teaser,
     button: Button,
     title: Title,
+    'video-card': VideoCard,
 }
 
 export const getStoryblokApi = (preview = false) => {

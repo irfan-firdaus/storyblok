@@ -4,7 +4,7 @@
     "display_name": null,
     "description": "Buttons are used to trigger a clear action. Use them for primary calls-to-action (CTAs) or for important links where the user is expected to do something next.",
     "created_at": "2026-01-22T14:08:19.534Z",
-    "updated_at": "2026-01-22T19:32:31.580Z",
+    "updated_at": "2026-02-03T08:27:15.000Z",
     "id": 136811722901797,
     "schema": {
       "text": {
@@ -62,7 +62,9 @@
         ],
         "default_value": "primary",
         "required": true,
-        "id": "2fV4LhNNSn-bVjM_ELzJSA"
+        "id": "2fV4LhNNSn-bVjM_ELzJSA",
+        "description": "Specify the Button variant.",
+        "tooltip": true
       },
       "size": {
         "type": "option",
@@ -86,18 +88,22 @@
           }
         ],
         "default_value": "medium",
-        "id": "rFhzulnxTaiz7GMq8Pqzcw"
+        "id": "rFhzulnxTaiz7GMq8Pqzcw",
+        "description": "Specify the Button size.",
+        "tooltip": true
       },
       "href": {
         "type": "multilink",
         "pos": 3,
-        "display_name": "link",
+        "display_name": "Link",
         "allow_target_blank": true,
-        "description": "Configure the button's link destination. Leave empty for non-navigating buttons. Supports internal pages (client-side navigation), external URLs, and email addresses.",
+        "description": "Supports internal pages, external URLs, and email addresses.",
         "email_link_type": true,
         "asset_link_type": false,
         "show_anchor": true,
-        "id": "wmI5jbhgSdapFa0c6OusxA"
+        "id": "wmI5jbhgSdapFa0c6OusxA",
+        "tooltip": true,
+        "required": true
       },
       "tab-80c66527-85c5-4a67-be9f-8a25a3690da3": {
         "display_name": "Icon",
@@ -110,46 +116,6 @@
         "type": "tab",
         "id": "gMZlJ4XFSme-n4olo2kNow",
         "name": "tab-80c66527-85c5-4a67-be9f-8a25a3690da3"
-      },
-      "tab-51fac2fd-4a81-4760-9c72-740f447a5c46": {
-        "display_name": "Submitting",
-        "keys": [
-          "submittingText",
-          "submitting"
-        ],
-        "pos": 6,
-        "type": "tab",
-        "id": "UfrC_UqBR2CccnQPRHpcRg",
-        "name": "tab-51fac2fd-4a81-4760-9c72-740f447a5c46"
-      },
-      "submitting": {
-        "type": "boolean",
-        "pos": 7,
-        "id": "rK2u3HunRw24c568QNVf8A"
-      },
-      "submittingText": {
-        "type": "text",
-        "pos": 8,
-        "conditional_settings": [
-          {
-            "modifications": [
-              {}
-            ],
-            "rule_match": "any",
-            "rule_conditions": [
-              {
-                "validated_object": {
-                  "type": "field",
-                  "field_key": "submitting",
-                  "field_attr": "value"
-                },
-                "validation": "equals",
-                "value": true
-              }
-            ]
-          }
-        ],
-        "id": "aoE_8qiLTbCl1uij_fTJDw"
       },
       "icon": {
         "type": "option",
@@ -167,51 +133,7 @@
             "value": "add",
             "name": "add"
           }
-        ]
-      },
-      "iconPosition": {
-        "type": "option",
-        "pos": 10,
-        "use_uuid": true,
-        "options": [
-          {
-            "_uid": "e6987a44-885a-4fbb-b827-245825a6615d",
-            "name": "trailing",
-            "value": "trailing"
-          },
-          {
-            "_uid": "03e1f103-dad1-4a9e-a461-335ec76a1be1",
-            "value": "leading",
-            "name": "leading"
-          }
         ],
-        "default_value": "trailing",
-        "conditional_settings": [
-          {
-            "modifications": [
-              {
-                "required": true
-              }
-            ],
-            "rule_match": "any",
-            "rule_conditions": [
-              {
-                "validated_object": {
-                  "type": "field",
-                  "field_key": "icon",
-                  "field_attr": "value"
-                },
-                "validation": "not_empty",
-                "value": null
-              }
-            ]
-          }
-        ],
-        "id": "0SV1qLaVTtm7Sfq77MUsIw"
-      },
-      "ariaLabel": {
-        "type": "text",
-        "pos": 11,
         "conditional_settings": [
           {
             "modifications": [
@@ -233,7 +155,88 @@
             ]
           }
         ],
-        "id": "JxIP_5wxSTO-QG-e7vFKcw"
+        "description": "Provide an optional icon to be displayed alongside the text content.",
+        "tooltip": true
+      },
+      "iconPosition": {
+        "type": "option",
+        "pos": 10,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "e6987a44-885a-4fbb-b827-245825a6615d",
+            "name": "trailing",
+            "value": "trailing"
+          },
+          {
+            "_uid": "03e1f103-dad1-4a9e-a461-335ec76a1be1",
+            "value": "leading",
+            "name": "leading"
+          }
+        ],
+        "default_value": "",
+        "conditional_settings": [
+          {
+            "modifications": [
+              {
+                "required": true
+              }
+            ],
+            "rule_match": "any",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "icon",
+                  "field_attr": "value"
+                },
+                "validation": "not_empty",
+                "value": null
+              }
+            ]
+          }
+        ],
+        "id": "0SV1qLaVTtm7Sfq77MUsIw",
+        "description": "Specify the position for the icon.",
+        "translatable": false,
+        "tooltip": true
+      },
+      "ariaLabel": {
+        "type": "text",
+        "pos": 11,
+        "conditional_settings": [
+          {
+            "modifications": [
+              {
+                "required": true
+              }
+            ],
+            "rule_match": "all",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "text",
+                  "field_attr": "value"
+                },
+                "validation": "empty",
+                "value": null
+              },
+              {
+                "value": null,
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "icon",
+                  "field_attr": "value"
+                },
+                "validation": "not_empty"
+              }
+            ]
+          }
+        ],
+        "id": "JxIP_5wxSTO-QG-e7vFKcw",
+        "tooltip": true,
+        "description": "When a Button only displays an icon it must include an aria-label or aria-labelledby attribute. This is crucial for screen reader users, providing a descriptive name for the button's action."
       }
     },
     "image": null,
@@ -249,6 +252,366 @@
     "icon": "layout-panel-top",
     "internal_tags_list": [],
     "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "content-card",
+    "display_name": null,
+    "description": "Content Card",
+    "created_at": "2026-02-02T13:43:55.035Z",
+    "updated_at": "2026-02-02T14:08:21.742Z",
+    "id": 140698562710580,
+    "schema": {
+      "variant": {
+        "type": "option",
+        "pos": 0,
+        "use_uuid": true,
+        "description": "Specify the background colour.",
+        "default_value": "white",
+        "options": [
+          {
+            "_uid": "d4767cd5-6118-4d34-9795-9020a19aa893",
+            "name": "white",
+            "value": "white"
+          },
+          {
+            "_uid": "6d90b4b0-c9ce-40d7-afa1-e434d9ad8297",
+            "value": "blue",
+            "name": "blue"
+          },
+          {
+            "_uid": "2a3ceb5f-ab6e-487e-91da-610627436a18",
+            "value": "neutral",
+            "name": "neutral"
+          },
+          {
+            "_uid": "9dfff239-a0aa-422f-9eae-7391930ea7f1",
+            "value": "transparent",
+            "name": "transparent"
+          }
+        ],
+        "exclude_empty_option": true,
+        "id": "yrqvzc3aQaW8KR8_ukBzXw"
+      },
+      "image": {
+        "type": "asset",
+        "pos": 1,
+        "filetypes": [
+          "images"
+        ],
+        "id": "Y_Wz0BolSXinkjjyTdca1w"
+      },
+      "heading": {
+        "type": "text",
+        "pos": 2,
+        "id": "HUtZ-BT1SqWLJKu73OPZyg"
+      },
+      "title": {
+        "type": "text",
+        "pos": 3,
+        "id": "Tm1f5l7rT7CHMRj7l9d67w"
+      },
+      "title_as": {
+        "type": "option",
+        "pos": 4,
+        "use_uuid": true,
+        "required": true,
+        "options": [
+          {
+            "_uid": "f4d9fe7a-70d1-43c8-9531-58754f4edaa4",
+            "name": "h1",
+            "value": "h1"
+          },
+          {
+            "_uid": "eee83067-f41f-4963-b15b-a8f3be3ced15",
+            "value": "h2",
+            "name": "h2"
+          },
+          {
+            "_uid": "a1e84ef6-a53e-4020-93fd-a364ce18e126",
+            "value": "h3",
+            "name": "h3"
+          },
+          {
+            "_uid": "e51136a9-0320-4c71-ac33-be9eacff32e2",
+            "value": "h4",
+            "name": "h4"
+          },
+          {
+            "_uid": "8fab15f5-9fa4-4db9-aa37-7f771e721440",
+            "value": "h5",
+            "name": "h5"
+          },
+          {
+            "_uid": "81976a35-b8ff-45e0-ba61-234ca0bad02e",
+            "value": "text",
+            "name": "text"
+          }
+        ],
+        "exclude_empty_option": true,
+        "default_value": "h1",
+        "id": "EOE6xBadTByDLSjuImS4pA"
+      },
+      "link": {
+        "type": "multilink",
+        "pos": 5,
+        "description": "Link on the Title",
+        "show_anchor": true,
+        "allow_target_blank": true,
+        "id": "oIgfUJYfQHyqt8G3RKUD4g"
+      },
+      "text": {
+        "type": "text",
+        "pos": 6,
+        "id": "mNqiLMaGTGqP5W9DImpVjg"
+      },
+      "text_as": {
+        "type": "option",
+        "pos": 7,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "36f308da-f20e-4014-91a8-93f79f7af9bc",
+            "name": "h1",
+            "value": "h1"
+          },
+          {
+            "_uid": "f8ca44e6-a557-4e0d-8647-79b78fa2f805",
+            "value": "h2",
+            "name": "h2"
+          },
+          {
+            "_uid": "d303a306-5ff8-4d01-815c-c584b75f2d39",
+            "value": "h3",
+            "name": "h3"
+          },
+          {
+            "_uid": "2d541964-5caa-49f1-8f74-33f4b1b1da3e",
+            "value": "h4",
+            "name": "h4"
+          },
+          {
+            "_uid": "b01a5763-9501-4f58-a5de-79fc0ee2ce84",
+            "value": "h5",
+            "name": "h5"
+          },
+          {
+            "_uid": "31a69177-b0db-430b-8b65-731351999b49",
+            "value": "text",
+            "name": "text"
+          }
+        ],
+        "default_value": "text",
+        "required": true,
+        "exclude_empty_option": true,
+        "id": "ypJkBU8FRlO_OBj_9SYL_A"
+      },
+      "cta": {
+        "type": "bloks",
+        "pos": 8,
+        "description": "Call to Action Button",
+        "minimum": 0,
+        "maximum": 1,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "button"
+        ],
+        "component_denylist": [],
+        "id": "5JH6HIUzTU6ZPgGwWvG4yw"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "content-card",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-lavender)",
+    "icon": "gallery-vertical",
+    "internal_tags_list": [
+      {
+        "id": 138924270005278,
+        "name": "card"
+      },
+      {
+        "id": 138924295253023,
+        "name": "content"
+      }
+    ],
+    "internal_tag_ids": [
+      "138924295253023",
+      "138924270005278"
+    ],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "download-card",
+    "display_name": "",
+    "description": "The Download Card is a content card specifically used for downloadable files (e.g., brochures, datasheets, manuals). It presents key details and provides clear access to download actions.",
+    "created_at": "2026-01-27T14:52:12.020Z",
+    "updated_at": "2026-01-29T14:10:32.129Z",
+    "id": 138591977566028,
+    "schema": {
+      "source": {
+        "type": "asset",
+        "pos": 0,
+        "filetypes": [
+          "texts"
+        ],
+        "required": true,
+        "description": "Specify the source of the downloadable file of the Download Card.\nSupported files: `pdf', 'dwg', 'doc', 'docx', 'zip`",
+        "id": "nhUf69p2Qdm04ERchVfSmw",
+        "conditional_settings": []
+      },
+      "image": {
+        "type": "asset",
+        "pos": 1,
+        "filetypes": [
+          "images"
+        ],
+        "id": "MiLOPiyBR8WoqrfcZAB-6g"
+      },
+      "title": {
+        "type": "text",
+        "pos": 2,
+        "id": "DFhgEECKSwy8pCvHipiCYw"
+      },
+      "title_as": {
+        "type": "option",
+        "pos": 3,
+        "use_uuid": true,
+        "required": true,
+        "options": [
+          {
+            "_uid": "f306094d-c664-4628-8c33-6055307e14a0",
+            "name": "h1",
+            "value": "h1"
+          },
+          {
+            "_uid": "474ef527-e314-4eec-97bc-99eb4637c1a7",
+            "value": "h2",
+            "name": "h2"
+          },
+          {
+            "_uid": "2efdb6d0-fb9b-41fa-8721-f3b71219b168",
+            "value": "h3",
+            "name": "h3"
+          },
+          {
+            "_uid": "726f44b8-c628-428a-84f1-380eafb22615",
+            "value": "h4",
+            "name": "h4"
+          },
+          {
+            "_uid": "db73ca49-14a3-4def-a3ad-cec26d22c880",
+            "value": "h5",
+            "name": "h5"
+          },
+          {
+            "_uid": "9ae94c93-ac24-49cd-8e42-b0abcdb83f4c",
+            "value": "text",
+            "name": "text"
+          }
+        ],
+        "default_value": "h4",
+        "id": "fO3NEmARQnyFOmtbfY-1eA",
+        "exclude_empty_option": true
+      },
+      "category": {
+        "type": "text",
+        "pos": 4,
+        "id": "-E_V4BYgR9GT3RUkxO1WBA"
+      },
+      "selectable": {
+        "type": "boolean",
+        "pos": 5,
+        "description": "Specify if available for multi-select workflows",
+        "id": "8dWiIZJQQOSdTTEzI4Dl1w"
+      },
+      "select_label": {
+        "type": "text",
+        "pos": 6,
+        "conditional_settings": [
+          {
+            "modifications": [
+              {
+                "display": "hide"
+              }
+            ],
+            "rule_match": "any",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "selectable",
+                  "field_attr": "value"
+                },
+                "validation": "equals",
+                "value": false
+              }
+            ]
+          }
+        ],
+        "id": "xUFCyRNmS5eGpX0AemB75Q",
+        "default_value": "Select file for download",
+        "description": "Set the `aria-label` on select"
+      },
+      "variant": {
+        "type": "option",
+        "pos": 7,
+        "display_name": "Variant",
+        "description": "Specify the grid or list presentation on desktop",
+        "conditional_settings": [],
+        "id": "2iaTMoKITXmBZL-xY7s-Pg",
+        "use_uuid": true,
+        "required": true,
+        "options": [
+          {
+            "_uid": "bf140d99-e573-4b6e-97dc-2f29bcc1a78d",
+            "name": "grid",
+            "value": "grid"
+          },
+          {
+            "_uid": "15e75d89-9a9f-4de7-99fc-8e07550751b6",
+            "value": "list",
+            "name": "list"
+          }
+        ],
+        "default_value": "grid",
+        "exclude_empty_option": true
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "download-card",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-lavender)",
+    "icon": "sticker",
+    "internal_tags_list": [
+      {
+        "id": 138924255857693,
+        "name": "download"
+      },
+      {
+        "id": 138924270005278,
+        "name": "card"
+      }
+    ],
+    "internal_tag_ids": [
+      "138924255857693",
+      "138924270005278"
+    ],
     "content_type_asset_preview": null,
     "metadata": {}
   },
@@ -275,6 +638,285 @@
     "preset_id": null,
     "real_name": "fallback-tester",
     "component_group_uuid": null,
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "footer",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-02-02T18:24:29.327Z",
+    "updated_at": "2026-02-02T18:24:29.327Z",
+    "id": 140767515967722,
+    "schema": {},
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "footer",
+    "component_group_uuid": "99b3a677-d974-419b-ba1d-28a2e8651c46",
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "global-settings",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-02-02T10:08:27.561Z",
+    "updated_at": "2026-02-03T09:33:25.939Z",
+    "id": 140645611779144,
+    "schema": {
+      "logo_footer": {
+        "type": "bloks",
+        "pos": 0,
+        "id": "I_hjNyIkQ_qWA_y4XuAZbQ",
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "logo"
+        ],
+        "component_denylist": [],
+        "maximum": 1
+      },
+      "title_footer": {
+        "type": "text",
+        "pos": 1,
+        "id": "6f5duKxJS4ip7L1yl_JPtw"
+      },
+      "footer_navigation": {
+        "type": "bloks",
+        "pos": 2,
+        "id": "NjECfVUyRPm6WShpDeTK2w"
+      },
+      "copyright_text": {
+        "type": "text",
+        "pos": 3,
+        "id": "027RMsOATimXRLIJ1BHWyg"
+      },
+      "logo_header": {
+        "type": "bloks",
+        "pos": 4,
+        "conditional_settings": [],
+        "restrict_type": "",
+        "restrict_components": true,
+        "id": "nJsreaCbTqCn0TwyB29GDg",
+        "component_whitelist": [
+          "logo"
+        ],
+        "component_denylist": [],
+        "maximum": 1
+      },
+      "tab-ad371f12-c309-4a75-9ccb-de8881f25f55": {
+        "display_name": "Header",
+        "keys": [
+          "logo_header"
+        ],
+        "pos": 5,
+        "type": "tab",
+        "id": "rTcfEsMJSnWcy96IgfJfVQ"
+      },
+      "tab-f923ac99-838f-4663-86de-3559bd3c04c0": {
+        "display_name": "Footer",
+        "keys": [
+          "logo_footer",
+          "title_footer",
+          "copyright_text",
+          "footer_navigation"
+        ],
+        "pos": 6,
+        "type": "tab",
+        "id": "-SOsmYOPRmOG3jVZvTwEwA"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": true,
+    "preview_tmpl": null,
+    "is_nestable": false,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "global-settings",
+    "component_group_uuid": "67130823-4415-46e3-81dc-999ddbcc7f12",
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "logo",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-02-02T13:22:46.156Z",
+    "updated_at": "2026-02-03T09:35:23.724Z",
+    "id": 140693365382096,
+    "schema": {
+      "light": {
+        "type": "asset",
+        "pos": 0,
+        "id": "YRa8Jn9XRNClDtlCdFqlFQ",
+        "filetypes": [
+          "images"
+        ],
+        "description": "Light logo image",
+        "tooltip": true
+      },
+      "dark": {
+        "type": "asset",
+        "pos": 1,
+        "filetypes": [
+          "images"
+        ],
+        "id": "30-fNs8aQV6oNeSXc5-qUg",
+        "description": "Dark logo image",
+        "tooltip": true
+      },
+      "tab-4a99d4a5-0936-40f5-957d-424784e69a21": {
+        "display_name": "Variant",
+        "keys": [
+          "variant"
+        ],
+        "pos": 2,
+        "type": "tab",
+        "id": "SpnUpQk2QPWVfUJHhOaaIQ",
+        "name": "tab-4a99d4a5-0936-40f5-957d-424784e69a21"
+      },
+      "tab-406e2672-4807-40ae-9c36-f21e78e9552e": {
+        "display_name": "Size",
+        "keys": [
+          "small"
+        ],
+        "pos": 3,
+        "type": "tab",
+        "id": "QG4mckgHQK6cNvIeeOlVLg",
+        "name": "tab-406e2672-4807-40ae-9c36-f21e78e9552e"
+      },
+      "small": {
+        "type": "option",
+        "pos": 4,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "92edf916-a845-45a8-8141-2f77d9ed5710",
+            "name": "Small",
+            "value": "small"
+          },
+          {
+            "_uid": "b5b4c6d9-b11f-4386-9861-c74481b718bf",
+            "value": "medium",
+            "name": "Medium"
+          },
+          {
+            "_uid": "fdd7a8e0-c515-4ac4-a0b5-22110b48d1d8",
+            "value": "large",
+            "name": "Large"
+          }
+        ],
+        "default_value": "medium",
+        "id": "PnSJiVsuR5miHE8e2uvceA",
+        "description": "Specify the size of the Logo. Defaults to medium.",
+        "tooltip": true
+      },
+      "variant": {
+        "type": "option",
+        "pos": 5,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "59b25d46-686f-42db-8d41-688ba605a003",
+            "name": "Light",
+            "value": "light"
+          },
+          {
+            "_uid": "9b14f65f-a059-48b9-8a98-256194f82a47",
+            "value": "dark",
+            "name": "Dark"
+          }
+        ],
+        "default_value": "light",
+        "description": "Specify the variant of the Logo. Defaults to light.",
+        "id": "hQZAQMBsTH68omdbgUDYRQ",
+        "tooltip": true
+      },
+      "lazy_loading": {
+        "type": "option",
+        "pos": 6,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "4f98ccf1-67e7-433a-bf64-cd8bd38b5398",
+            "name": "Lazy",
+            "value": "lazy"
+          },
+          {
+            "_uid": "2fbe8a33-6c82-4426-b839-42098103b207",
+            "value": "eager",
+            "name": "Eager"
+          }
+        ],
+        "default_value": "eager",
+        "description": "Lazy or eager loading of logo image. Since this is a logo, the default option is eager.",
+        "id": "7xwRPFHSQOS1NHoKA3LwkQ",
+        "tooltip": true
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "logo",
+    "component_group_uuid": "67130823-4415-46e3-81dc-999ddbcc7f12",
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "mega-menu",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-02-02T13:20:36.311Z",
+    "updated_at": "2026-02-02T13:21:16.648Z",
+    "id": 140692833536973,
+    "schema": {
+      "menu_items": {
+        "type": "bloks",
+        "pos": 0,
+        "display_name": "Menu Items",
+        "restrict_type": "",
+        "restrict_components": true,
+        "id": "rwWE6H5xQoq-GKopYZKrag",
+        "component_whitelist": [
+          "menu-link"
+        ]
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "mega-menu",
+    "component_group_uuid": "812c9f1d-240f-4c31-906d-14e905a031a8",
     "color": null,
     "icon": null,
     "internal_tags_list": [],
@@ -345,6 +987,127 @@
     "icon": null,
     "internal_tags_list": [],
     "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "text-card",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-01-29T15:00:18.938Z",
+    "updated_at": "2026-01-29T16:07:24.929Z",
+    "id": 139301760777684,
+    "schema": {
+      "heading": {
+        "type": "text",
+        "pos": 0,
+        "id": "AEWKu3ABRZOXvn8m-Gcy5Q"
+      },
+      "title": {
+        "type": "text",
+        "pos": 1,
+        "id": "mSRAIyglTn-CmTgSMb5uaA"
+      },
+      "title_as": {
+        "type": "option",
+        "pos": 2,
+        "use_uuid": true,
+        "id": "ITH-AUMwS4SbUWUWl649rA",
+        "options": [
+          {
+            "_uid": "4b1af3b6-dceb-4ad5-a237-a2b7b778f079",
+            "name": "h1",
+            "value": "h1"
+          },
+          {
+            "_uid": "7ddaf140-8d55-4a25-9463-1e3bdfa841c6",
+            "value": "h2",
+            "name": "h2"
+          },
+          {
+            "_uid": "1377464d-41a6-4550-83da-4927a422e086",
+            "value": "h3",
+            "name": "h3"
+          },
+          {
+            "_uid": "f89118f7-0cf0-406a-a60e-8617b1ec57b5",
+            "value": "h4",
+            "name": "h4"
+          },
+          {
+            "_uid": "3e88c182-d7cf-48db-b954-c448a95570fb",
+            "value": "h5",
+            "name": "h5"
+          },
+          {
+            "_uid": "c7619e3b-dcf5-4287-95c9-c24b3ffb14e0",
+            "value": "text",
+            "name": "text"
+          }
+        ],
+        "exclude_empty_option": true,
+        "default_value": "h2",
+        "required": true
+      },
+      "link": {
+        "type": "multilink",
+        "pos": 3,
+        "allow_target_blank": true,
+        "show_anchor": true,
+        "description": "Link on the Title",
+        "id": "Wbyhq6IfRQWKlkafqBdBGA"
+      },
+      "lead_text": {
+        "type": "text",
+        "pos": 4,
+        "id": "SN97xAsCTti6If6XVJEnoQ"
+      },
+      "text": {
+        "type": "text",
+        "pos": 5,
+        "id": "rjkxoRPoTa-7Ls0uVl5_hA"
+      },
+      "cta": {
+        "type": "bloks",
+        "pos": 6,
+        "id": "W3IIfrGPQSm5NKqC8wJnvQ",
+        "conditional_settings": [],
+        "minimum": 0,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "button"
+        ],
+        "component_denylist": [],
+        "description": "Call To Action Button",
+        "maximum": 1
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "text-card",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-lavender)",
+    "icon": "align-left",
+    "internal_tags_list": [
+      {
+        "id": 138924270005278,
+        "name": "card"
+      },
+      {
+        "id": 139301716995186,
+        "name": "text"
+      }
+    ],
+    "internal_tag_ids": [
+      "139301716995186",
+      "138924270005278"
+    ],
     "content_type_asset_preview": null,
     "metadata": {}
   },
@@ -536,6 +1299,116 @@
     "icon": "layout-panel-top",
     "internal_tags_list": [],
     "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "video-card",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-01-29T13:47:45.054Z",
+    "updated_at": "2026-02-02T13:08:09.449Z",
+    "id": 139283927276305,
+    "schema": {
+      "source": {
+        "type": "asset",
+        "pos": 0,
+        "required": true,
+        "id": "Vc968jl9T9SysXYAVPoCAQ",
+        "filetypes": [
+          "videos"
+        ],
+        "allow_external_url": true
+      },
+      "autoplay": {
+        "type": "boolean",
+        "pos": 1,
+        "id": "Ej8tC0WTTnSz-wvXTQcppA"
+      },
+      "progressLabel": {
+        "type": "text",
+        "pos": 2,
+        "id": "K7QAr-boQC6i2iAESPz0Cw",
+        "required": true
+      },
+      "playLabel": {
+        "type": "text",
+        "pos": 3,
+        "id": "THOzC3BeS1G7_NF5L4Fq_w",
+        "required": true
+      },
+      "muteLabel": {
+        "type": "text",
+        "pos": 4,
+        "id": "1j8XSfHzSY6vZqfQGY_OKg",
+        "required": true
+      },
+      "variant": {
+        "type": "option",
+        "pos": 5,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "d6d86618-c35e-4c83-8f29-1fe61d3a3984",
+            "name": "simple",
+            "value": "simple"
+          },
+          {
+            "_uid": "ff6b36fc-e488-434e-ac34-9ef4ca2b1ad1",
+            "value": "detailed",
+            "name": "detailed"
+          }
+        ],
+        "default_value": "simple",
+        "id": "BH51zeJ9RlCkBc67VygN0A"
+      },
+      "fullscreenLabel": {
+        "type": "text",
+        "pos": 6,
+        "conditional_settings": [
+          {
+            "modifications": [
+              {
+                "display": "hide"
+              }
+            ],
+            "rule_match": "any",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "variant",
+                  "field_attr": "value"
+                },
+                "validation": "equals",
+                "value": "simple"
+              }
+            ]
+          }
+        ],
+        "id": "qZO9n8aFSoKNqcW4XkFWWA"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "video-card",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-lavender)",
+    "icon": "monitor",
+    "internal_tags_list": [
+      {
+        "id": 138924270005278,
+        "name": "card"
+      }
+    ],
+    "internal_tag_ids": [
+      "138924270005278"
+    ],
     "content_type_asset_preview": null,
     "metadata": {}
   }
