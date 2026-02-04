@@ -1,5 +1,118 @@
 [
   {
+    "name": "accordion",
+    "display_name": null,
+    "description": "Accordion",
+    "created_at": "2026-02-03T15:00:04.741Z",
+    "updated_at": "2026-02-04T09:00:42.413Z",
+    "id": 141071174624582,
+    "schema": {
+      "name": {
+        "type": "text",
+        "pos": 0,
+        "required": true,
+        "description": "Multiple Accordion items can grouped by using the same 'name' attribute.",
+        "id": "pDNaftUaQ0adKdz3XGpK5w"
+      },
+      "variant": {
+        "type": "option",
+        "pos": 1,
+        "use_uuid": true,
+        "description": "Set which Accordion variant to use",
+        "options": [
+          {
+            "_uid": "22e1b6dd-f0c5-47ab-b9cf-7748ed7db728",
+            "name": "plus",
+            "value": "plus"
+          },
+          {
+            "_uid": "4a05003b-1dd4-4eb8-b53e-21e914081e82",
+            "value": "chevron",
+            "name": "chevron"
+          }
+        ],
+        "default_value": "plus",
+        "exclude_empty_option": true,
+        "id": "0cF443wDRcCYIqkp-DQBPg"
+      },
+      "items": {
+        "type": "bloks",
+        "pos": 2,
+        "conditional_settings": [],
+        "maximum": 15,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "accordion_item"
+        ],
+        "component_denylist": [],
+        "minimum": 1,
+        "id": "AxaGS8qxSNeejztJDklKzA",
+        "description": ""
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": "Accordions are used to progressively reveal and hide content within a page. ",
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "accordion",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-lavender)",
+    "icon": "credit-card",
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "accordion_item",
+    "display_name": null,
+    "description": "Accordion Item",
+    "created_at": "2026-02-03T15:12:28.395Z",
+    "updated_at": "2026-02-04T08:59:35.328Z",
+    "id": 141074220631595,
+    "schema": {
+      "title": {
+        "type": "text",
+        "pos": 0,
+        "id": "yR3JH-f5Qxaba5DLknSSGA",
+        "required": true
+      },
+      "content": {
+        "type": "text",
+        "pos": 1,
+        "restrict_type": "",
+        "restrict_components": true,
+        "required": true,
+        "id": "-NBdZzXzSCWrctff7X2BEQ"
+      },
+      "open": {
+        "type": "boolean",
+        "pos": 2,
+        "id": "6gxnzK_7REaxFFZzOZibdg",
+        "description": "Set whether the accordion item should be open by default. \nOnly one item can be open at a time."
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "accordion_item",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-light-red)",
+    "icon": "between-horizontal-start",
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
     "name": "button",
     "display_name": null,
     "description": "Buttons are used to trigger a clear action. Use them for primary calls-to-action (CTAs) or for important links where the user is expected to do something next.",
@@ -384,7 +497,7 @@
     "display_name": null,
     "description": "Content Card",
     "created_at": "2026-02-02T13:43:55.035Z",
-    "updated_at": "2026-02-02T14:08:21.742Z",
+    "updated_at": "2026-02-04T09:51:33.611Z",
     "id": 140698562710580,
     "schema": {
       "variant": {
@@ -466,11 +579,6 @@
             "_uid": "8fab15f5-9fa4-4db9-aa37-7f771e721440",
             "value": "h5",
             "name": "h5"
-          },
-          {
-            "_uid": "81976a35-b8ff-45e0-ba61-234ca0bad02e",
-            "value": "text",
-            "name": "text"
           }
         ],
         "exclude_empty_option": true,
@@ -522,11 +630,11 @@
           },
           {
             "_uid": "31a69177-b0db-430b-8b65-731351999b49",
-            "value": "text",
-            "name": "text"
+            "value": "p",
+            "name": "p"
           }
         ],
-        "default_value": "text",
+        "default_value": "p",
         "required": true,
         "exclude_empty_option": true,
         "id": "ypJkBU8FRlO_OBj_9SYL_A"
@@ -774,32 +882,63 @@
     "display_name": null,
     "description": "",
     "created_at": "2026-02-03T12:10:40.005Z",
-    "updated_at": "2026-02-03T12:52:41.971Z",
+    "updated_at": "2026-02-03T18:20:19.554Z",
     "id": 141029539876752,
     "schema": {
       "title": {
-        "type": "bloks",
+        "type": "text",
         "pos": 0,
         "id": "gzyvX65sSOOG_LGhwCmNPA",
         "tooltip": true,
         "description": "Title shown as a heading on top of the group section.",
         "restrict_type": "",
         "restrict_components": true,
-        "component_whitelist": [
-          "title"
+        "component_whitelist": [],
+        "component_denylist": [],
+        "maximum": 1,
+        "required": true
+      },
+      "title_as": {
+        "type": "option",
+        "pos": 1,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "481e08ed-775c-41d6-8406-9e990213b409",
+            "value": "h2",
+            "name": "h2"
+          },
+          {
+            "_uid": "d376200c-e72e-489c-93b6-8403a299f10c",
+            "value": "h3",
+            "name": "h3"
+          },
+          {
+            "_uid": "d71ffee4-c581-4926-bddd-66b76ee43371",
+            "value": "h4",
+            "name": "h4"
+          },
+          {
+            "_uid": "2f32b488-14b7-493e-b354-12273f67aa2a",
+            "value": "h5",
+            "name": "h5"
+          }
         ],
-        "component_denylist": []
+        "id": "YKj_XgD5Tl-hdepbif8ejg",
+        "default_value": "h4",
+        "required": false
       },
       "footer_navigation_link": {
         "type": "bloks",
-        "pos": 1,
+        "pos": 2,
         "restrict_type": "",
         "restrict_components": true,
         "component_whitelist": [
           "footer-navigation-link"
         ],
         "component_denylist": [],
-        "id": "5V11w7T3Qt63DjLe3ZvQoQ"
+        "id": "5V11w7T3Qt63DjLe3ZvQoQ",
+        "required": true
       }
     },
     "image": null,
@@ -855,11 +994,113 @@
     "metadata": {}
   },
   {
+    "name": "footer-social-media",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-02-03T15:58:47.925Z",
+    "updated_at": "2026-02-03T16:00:23.085Z",
+    "id": 141085605586904,
+    "schema": {
+      "title": {
+        "type": "text",
+        "pos": 0,
+        "maximum": 1,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "footer-social-media-title"
+        ],
+        "component_denylist": [],
+        "id": "9cqYrVUEQPGe-Hfuebqg4w"
+      },
+      "link": {
+        "type": "bloks",
+        "pos": 1,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "footer-social-media-link"
+        ],
+        "component_denylist": [],
+        "id": "vZ02k698R7KlXuaUu02_ow"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "footer-social-media",
+    "component_group_uuid": "99b3a677-d974-419b-ba1d-28a2e8651c46",
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "footer-social-media-link",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-02-03T15:47:39.047Z",
+    "updated_at": "2026-02-03T16:06:13.931Z",
+    "id": 141082865862343,
+    "schema": {
+      "label": {
+        "type": "text",
+        "pos": 0,
+        "id": "T7Q-_2hmRXev6h7mODp9Yg"
+      },
+      "url": {
+        "type": "multilink",
+        "pos": 1,
+        "allow_target_blank": true,
+        "id": "MgVlD9ctREqNJqVvKEhGww"
+      },
+      "icon": {
+        "type": "option",
+        "pos": 2,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "68c7343f-3959-4c8f-a424-5d1e6832c453",
+            "name": "Linkedin",
+            "value": "linkedin"
+          },
+          {
+            "_uid": "28773b17-7a6b-45c7-9468-a1aca510987a",
+            "value": "x",
+            "name": "X"
+          }
+        ],
+        "id": "LMOnVWsHSQ-3Imf8fBUhRw"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "footer-social-media-link",
+    "component_group_uuid": "99b3a677-d974-419b-ba1d-28a2e8651c46",
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
     "name": "global-settings",
     "display_name": null,
     "description": "",
     "created_at": "2026-02-02T10:08:27.561Z",
-    "updated_at": "2026-02-03T12:48:02.231Z",
+    "updated_at": "2026-02-03T18:26:18.610Z",
     "id": 140645611779144,
     "schema": {
       "logo_footer": {
@@ -879,7 +1120,12 @@
         "pos": 1,
         "id": "6f5duKxJS4ip7L1yl_JPtw",
         "tooltip": true,
-        "description": "Footer title that can be used in various sections of the footer. An example is \"Kingspan [Division Name].\" By design it is used as a part of the copyright text at the bottom."
+        "description": "By design, it is used as a part of the copyright text at the bottom.",
+        "maximum": 1,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [],
+        "component_denylist": []
       },
       "footer_navigation": {
         "type": "bloks",
@@ -894,16 +1140,32 @@
         "tooltip": true,
         "description": "Footer navigation is a parent to footer columns."
       },
+      "footer_social_media": {
+        "type": "bloks",
+        "pos": 3,
+        "id": "mtkwPP1nTj6u8V3ZXfPfJA",
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "footer-social-media"
+        ],
+        "component_denylist": [],
+        "component_group_whitelist": [],
+        "component_group_denylist": [],
+        "component_tag_whitelist": [],
+        "component_tag_denylist": [],
+        "conditional_settings": []
+      },
       "copyright_text": {
         "type": "text",
-        "pos": 3,
+        "pos": 4,
         "id": "027RMsOATimXRLIJ1BHWyg",
         "tooltip": true,
         "description": "Copyright text that goes at the bottom of the footer. For example, \"All rights reserved.\""
       },
       "logo_header": {
         "type": "bloks",
-        "pos": 4,
+        "pos": 5,
         "conditional_settings": [],
         "restrict_type": "",
         "restrict_components": true,
@@ -919,7 +1181,7 @@
         "keys": [
           "logo_header"
         ],
-        "pos": 5,
+        "pos": 6,
         "type": "tab",
         "id": "rTcfEsMJSnWcy96IgfJfVQ"
       },
@@ -929,9 +1191,10 @@
           "logo_footer",
           "footer_title",
           "copyright_text",
-          "footer_navigation"
+          "footer_navigation",
+          "footer_social_media"
         ],
-        "pos": 6,
+        "pos": 7,
         "type": "tab",
         "id": "-SOsmYOPRmOG3jVZvTwEwA"
       }
@@ -953,11 +1216,53 @@
     "metadata": {}
   },
   {
+    "name": "image",
+    "display_name": null,
+    "description": "The Image component is used to display images with consistent styling.",
+    "created_at": "2026-02-03T16:01:42.742Z",
+    "updated_at": "2026-02-04T09:43:51.457Z",
+    "id": 141086321641500,
+    "schema": {
+      "image": {
+        "type": "asset",
+        "pos": 0,
+        "id": "O0hEeUZwRzKgMF2wGt9jWg"
+      },
+      "altText": {
+        "type": "text",
+        "pos": 1,
+        "id": "cdb0z-QHTpeWJE6nGdi9fw"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "image",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-lavender)",
+    "icon": "file",
+    "internal_tags_list": [
+      {
+        "id": 138924295253023,
+        "name": "content"
+      }
+    ],
+    "internal_tag_ids": [
+      "138924295253023"
+    ],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
     "name": "logo",
     "display_name": null,
     "description": "",
     "created_at": "2026-02-02T13:22:46.156Z",
-    "updated_at": "2026-02-03T09:35:23.724Z",
+    "updated_at": "2026-02-04T09:14:41.667Z",
     "id": 140693365382096,
     "schema": {
       "light": {
@@ -980,12 +1285,41 @@
         "description": "Dark logo image",
         "tooltip": true
       },
+      "alt": {
+        "type": "text",
+        "pos": 2,
+        "required": true,
+        "description": "Logo alt. Required for accessibility.",
+        "tooltip": true,
+        "id": "GivoQwq-RYa8wGUmE-Uisg"
+      },
+      "lazy_loading": {
+        "type": "option",
+        "pos": 3,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "4f98ccf1-67e7-433a-bf64-cd8bd38b5398",
+            "name": "Lazy",
+            "value": "lazy"
+          },
+          {
+            "_uid": "2fbe8a33-6c82-4426-b839-42098103b207",
+            "value": "eager",
+            "name": "Eager"
+          }
+        ],
+        "default_value": "eager",
+        "description": "Lazy or eager loading of logo image. Since this is a logo, the default option is eager.",
+        "id": "7xwRPFHSQOS1NHoKA3LwkQ",
+        "tooltip": true
+      },
       "tab-4a99d4a5-0936-40f5-957d-424784e69a21": {
         "display_name": "Variant",
         "keys": [
           "variant"
         ],
-        "pos": 2,
+        "pos": 4,
         "type": "tab",
         "id": "SpnUpQk2QPWVfUJHhOaaIQ",
         "name": "tab-4a99d4a5-0936-40f5-957d-424784e69a21"
@@ -995,14 +1329,14 @@
         "keys": [
           "small"
         ],
-        "pos": 3,
+        "pos": 5,
         "type": "tab",
         "id": "QG4mckgHQK6cNvIeeOlVLg",
         "name": "tab-406e2672-4807-40ae-9c36-f21e78e9552e"
       },
       "small": {
         "type": "option",
-        "pos": 4,
+        "pos": 6,
         "use_uuid": true,
         "options": [
           {
@@ -1028,7 +1362,7 @@
       },
       "variant": {
         "type": "option",
-        "pos": 5,
+        "pos": 7,
         "use_uuid": true,
         "options": [
           {
@@ -1045,27 +1379,6 @@
         "default_value": "light",
         "description": "Specify the variant of the Logo. Defaults to light.",
         "id": "hQZAQMBsTH68omdbgUDYRQ",
-        "tooltip": true
-      },
-      "lazy_loading": {
-        "type": "option",
-        "pos": 6,
-        "use_uuid": true,
-        "options": [
-          {
-            "_uid": "4f98ccf1-67e7-433a-bf64-cd8bd38b5398",
-            "name": "Lazy",
-            "value": "lazy"
-          },
-          {
-            "_uid": "2fbe8a33-6c82-4426-b839-42098103b207",
-            "value": "eager",
-            "name": "Eager"
-          }
-        ],
-        "default_value": "eager",
-        "description": "Lazy or eager loading of logo image. Since this is a logo, the default option is eager.",
-        "id": "7xwRPFHSQOS1NHoKA3LwkQ",
         "tooltip": true
       }
     },
@@ -1192,7 +1505,7 @@
     "display_name": null,
     "description": "",
     "created_at": "2026-01-29T15:00:18.938Z",
-    "updated_at": "2026-02-03T12:44:38.825Z",
+    "updated_at": "2026-02-04T09:35:46.605Z",
     "id": 139301760777684,
     "schema": {
       "variant": {
@@ -1258,11 +1571,6 @@
             "_uid": "3e88c182-d7cf-48db-b954-c448a95570fb",
             "value": "h5",
             "name": "h5"
-          },
-          {
-            "_uid": "c7619e3b-dcf5-4287-95c9-c24b3ffb14e0",
-            "value": "text",
-            "name": "text"
           }
         ],
         "exclude_empty_option": true,

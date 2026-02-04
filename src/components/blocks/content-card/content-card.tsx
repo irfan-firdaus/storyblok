@@ -11,10 +11,10 @@ type ContentCardProps = {
 }
 
 export const ContentCard = ({ blok }: ContentCardProps) => {
-    const titleAs = blok.title_as === 'text' || !blok.title_as ? 'p' : blok.title_as
-    const textAs = blok.text_as === 'text' || !blok.text_as ? 'p' : blok.text_as
+    const { variant, image, heading, title, title_as, link, text, text_as } = blok
+    const cta = blok.cta?.[0]
 
-    const assetUrl = blok.image?.filename || ''
+    const assetUrl = image?.filename || ''
 
     const dimensions = {
         width: assetUrl.split('/')[5]?.split('x')[0] || '100',
@@ -22,41 +22,38 @@ export const ContentCard = ({ blok }: ContentCardProps) => {
     }
 
     return (
-        <BaseContentCard
-            {...sbEditable(blok)}
-            variant={blok.variant || 'white'}
-        >
-            {blok?.image && assetUrl && (
+        <BaseContentCard {...sbEditable(blok)} variant={variant || 'white'}>
+            {image && assetUrl && (
                 <BaseContentCard.Image>
                     <Image
                         src={assetUrl}
-                        alt={blok.image.alt !== null ? blok.image.alt : ''}
+                        alt={image?.alt || ''}
                         width={parseInt(dimensions.width)}
                         height={parseInt(dimensions.height)}
                     />
                 </BaseContentCard.Image>
             )}
             <BaseContentCard.Body>
-                {blok.heading && (
-                    <BaseContentCard.Heading>
-                        {blok.heading}
-                    </BaseContentCard.Heading>
+                {heading && (
+                    <BaseContentCard.Heading>{heading}</BaseContentCard.Heading>
                 )}
-                {blok.title && (
-                    <BaseContentCard.Title as={titleAs}>
-                        {blok.link?.url ? (
-                            <Link blokLink={blok.link}>{blok.title}</Link>
+                {title && (
+                    <BaseContentCard.Title as={title_as || 'h1'}>
+                        {link?.url ? (
+                            <Link blokLink={link}>{title}</Link>
                         ) : (
-                            blok.title
+                            title
                         )}
                     </BaseContentCard.Title>
                 )}
-                <BaseContentCard.Text as={textAs}>
-                    {blok.text}
-                </BaseContentCard.Text>
-                {blok.cta?.[0] && (
+                {text && (
+                    <BaseContentCard.Text as={text_as || 'p'}>
+                        {text}
+                    </BaseContentCard.Text>
+                )}
+                {cta && (
                     <BaseContentCard.CTA>
-                        <StoryblokComponent blok={blok.cta[0]} />
+                        <StoryblokComponent blok={cta} />
                     </BaseContentCard.CTA>
                 )}
             </BaseContentCard.Body>
