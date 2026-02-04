@@ -497,7 +497,7 @@
     "display_name": null,
     "description": "Content Card",
     "created_at": "2026-02-02T13:43:55.035Z",
-    "updated_at": "2026-02-02T14:08:21.742Z",
+    "updated_at": "2026-02-04T09:51:33.611Z",
     "id": 140698562710580,
     "schema": {
       "variant": {
@@ -579,11 +579,6 @@
             "_uid": "8fab15f5-9fa4-4db9-aa37-7f771e721440",
             "value": "h5",
             "name": "h5"
-          },
-          {
-            "_uid": "81976a35-b8ff-45e0-ba61-234ca0bad02e",
-            "value": "text",
-            "name": "text"
           }
         ],
         "exclude_empty_option": true,
@@ -635,11 +630,11 @@
           },
           {
             "_uid": "31a69177-b0db-430b-8b65-731351999b49",
-            "value": "text",
-            "name": "text"
+            "value": "p",
+            "name": "p"
           }
         ],
-        "default_value": "text",
+        "default_value": "p",
         "required": true,
         "exclude_empty_option": true,
         "id": "ypJkBU8FRlO_OBj_9SYL_A"
@@ -1225,9 +1220,25 @@
     "display_name": null,
     "description": "The Image component is used to display images with consistent styling.",
     "created_at": "2026-02-03T16:01:42.742Z",
-    "updated_at": "2026-02-03T16:01:42.742Z",
+    "updated_at": "2026-02-04T09:59:50.724Z",
     "id": 141086321641500,
-    "schema": {},
+    "schema": {
+      "image": {
+        "type": "asset",
+        "pos": 0,
+        "id": "O0hEeUZwRzKgMF2wGt9jWg",
+        "required": true,
+        "filetypes": [
+          "images"
+        ]
+      },
+      "altText": {
+        "type": "text",
+        "pos": 1,
+        "id": "cdb0z-QHTpeWJE6nGdi9fw",
+        "required": true
+      }
+    },
     "image": null,
     "preview_field": null,
     "is_root": false,
@@ -1237,8 +1248,8 @@
     "preset_id": null,
     "real_name": "image",
     "component_group_uuid": null,
-    "color": null,
-    "icon": null,
+    "color": "var(--sb-color-accent-background-lavender)",
+    "icon": "file",
     "internal_tags_list": [
       {
         "id": 138924295253023,
@@ -1256,7 +1267,7 @@
     "display_name": null,
     "description": "",
     "created_at": "2026-02-02T13:22:46.156Z",
-    "updated_at": "2026-02-04T09:14:41.667Z",
+    "updated_at": "2026-02-04T11:01:12.295Z",
     "id": 140693365382096,
     "schema": {
       "light": {
@@ -1287,50 +1298,9 @@
         "tooltip": true,
         "id": "GivoQwq-RYa8wGUmE-Uisg"
       },
-      "lazy_loading": {
+      "size": {
         "type": "option",
         "pos": 3,
-        "use_uuid": true,
-        "options": [
-          {
-            "_uid": "4f98ccf1-67e7-433a-bf64-cd8bd38b5398",
-            "name": "Lazy",
-            "value": "lazy"
-          },
-          {
-            "_uid": "2fbe8a33-6c82-4426-b839-42098103b207",
-            "value": "eager",
-            "name": "Eager"
-          }
-        ],
-        "default_value": "eager",
-        "description": "Lazy or eager loading of logo image. Since this is a logo, the default option is eager.",
-        "id": "7xwRPFHSQOS1NHoKA3LwkQ",
-        "tooltip": true
-      },
-      "tab-4a99d4a5-0936-40f5-957d-424784e69a21": {
-        "display_name": "Variant",
-        "keys": [
-          "variant"
-        ],
-        "pos": 4,
-        "type": "tab",
-        "id": "SpnUpQk2QPWVfUJHhOaaIQ",
-        "name": "tab-4a99d4a5-0936-40f5-957d-424784e69a21"
-      },
-      "tab-406e2672-4807-40ae-9c36-f21e78e9552e": {
-        "display_name": "Size",
-        "keys": [
-          "small"
-        ],
-        "pos": 5,
-        "type": "tab",
-        "id": "QG4mckgHQK6cNvIeeOlVLg",
-        "name": "tab-406e2672-4807-40ae-9c36-f21e78e9552e"
-      },
-      "small": {
-        "type": "option",
-        "pos": 6,
         "use_uuid": true,
         "options": [
           {
@@ -1356,7 +1326,7 @@
       },
       "variant": {
         "type": "option",
-        "pos": 7,
+        "pos": 4,
         "use_uuid": true,
         "options": [
           {
@@ -1373,6 +1343,27 @@
         "default_value": "light",
         "description": "Specify the variant of the Logo. Defaults to light.",
         "id": "hQZAQMBsTH68omdbgUDYRQ",
+        "tooltip": true
+      },
+      "lazy_loading": {
+        "type": "option",
+        "pos": 5,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "4f98ccf1-67e7-433a-bf64-cd8bd38b5398",
+            "name": "Lazy",
+            "value": "lazy"
+          },
+          {
+            "_uid": "2fbe8a33-6c82-4426-b839-42098103b207",
+            "value": "eager",
+            "name": "Eager"
+          }
+        ],
+        "default_value": "eager",
+        "description": "Lazy or eager loading of logo image. Since this is a logo, the default option is eager.",
+        "id": "7xwRPFHSQOS1NHoKA3LwkQ",
         "tooltip": true
       }
     },
@@ -1462,6 +1453,77 @@
     "icon": null,
     "internal_tags_list": [],
     "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "rich-text-card",
+    "display_name": null,
+    "description": "RichTextCard is used to present blocks of textual information as a visually distinct, contained unit.",
+    "created_at": "2026-02-04T12:13:19.345Z",
+    "updated_at": "2026-02-04T12:15:15.177Z",
+    "id": 141384086926564,
+    "schema": {
+      "leadText": {
+        "type": "text",
+        "pos": 0,
+        "id": "dOdEhsKmT96h2o_0DoCPIA"
+      },
+      "text": {
+        "type": "text",
+        "pos": 1,
+        "id": "QO4_v3wyQY-Srr_jkzKnNQ"
+      },
+      "gap": {
+        "type": "option",
+        "pos": 2,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "fa733540-8fc3-4b3d-aea1-1aebb47306d2",
+            "name": "medium",
+            "value": "medium"
+          },
+          {
+            "_uid": "f8f68b9e-84fe-47cf-b78f-cbf2409a9104",
+            "value": "large",
+            "name": "large"
+          }
+        ],
+        "default_value": "medium",
+        "id": "56ese-W0QEyIDx8kvsUg6Q"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "rich-text-card",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-lavender)",
+    "icon": "between-horizontal-start",
+    "internal_tags_list": [
+      {
+        "id": 138924270005278,
+        "name": "card"
+      },
+      {
+        "id": 138924295253023,
+        "name": "content"
+      },
+      {
+        "id": 139301716995186,
+        "name": "text"
+      }
+    ],
+    "internal_tag_ids": [
+      "138924270005278",
+      "139301716995186",
+      "138924295253023"
+    ],
     "content_type_asset_preview": null,
     "metadata": {}
   },
