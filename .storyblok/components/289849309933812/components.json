@@ -1,5 +1,118 @@
 [
   {
+    "name": "accordion",
+    "display_name": null,
+    "description": "Accordion",
+    "created_at": "2026-02-03T15:00:04.741Z",
+    "updated_at": "2026-02-04T09:00:42.413Z",
+    "id": 141071174624582,
+    "schema": {
+      "name": {
+        "type": "text",
+        "pos": 0,
+        "required": true,
+        "description": "Multiple Accordion items can grouped by using the same 'name' attribute.",
+        "id": "pDNaftUaQ0adKdz3XGpK5w"
+      },
+      "variant": {
+        "type": "option",
+        "pos": 1,
+        "use_uuid": true,
+        "description": "Set which Accordion variant to use",
+        "options": [
+          {
+            "_uid": "22e1b6dd-f0c5-47ab-b9cf-7748ed7db728",
+            "name": "plus",
+            "value": "plus"
+          },
+          {
+            "_uid": "4a05003b-1dd4-4eb8-b53e-21e914081e82",
+            "value": "chevron",
+            "name": "chevron"
+          }
+        ],
+        "default_value": "plus",
+        "exclude_empty_option": true,
+        "id": "0cF443wDRcCYIqkp-DQBPg"
+      },
+      "items": {
+        "type": "bloks",
+        "pos": 2,
+        "conditional_settings": [],
+        "maximum": 15,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "accordion_item"
+        ],
+        "component_denylist": [],
+        "minimum": 1,
+        "id": "AxaGS8qxSNeejztJDklKzA",
+        "description": ""
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": "Accordions are used to progressively reveal and hide content within a page. ",
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "accordion",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-lavender)",
+    "icon": "credit-card",
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "accordion_item",
+    "display_name": null,
+    "description": "Accordion Item",
+    "created_at": "2026-02-03T15:12:28.395Z",
+    "updated_at": "2026-02-04T08:59:35.328Z",
+    "id": 141074220631595,
+    "schema": {
+      "title": {
+        "type": "text",
+        "pos": 0,
+        "id": "yR3JH-f5Qxaba5DLknSSGA",
+        "required": true
+      },
+      "content": {
+        "type": "text",
+        "pos": 1,
+        "restrict_type": "",
+        "restrict_components": true,
+        "required": true,
+        "id": "-NBdZzXzSCWrctff7X2BEQ"
+      },
+      "open": {
+        "type": "boolean",
+        "pos": 2,
+        "id": "6gxnzK_7REaxFFZzOZibdg",
+        "description": "Set whether the accordion item should be open by default. \nOnly one item can be open at a time."
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "accordion_item",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-light-red)",
+    "icon": "between-horizontal-start",
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
     "name": "button",
     "display_name": null,
     "description": "Buttons are used to trigger a clear action. Use them for primary calls-to-action (CTAs) or for important links where the user is expected to do something next.",
@@ -252,6 +365,130 @@
     "icon": "layout-panel-top",
     "internal_tags_list": [],
     "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "contact-card",
+    "display_name": null,
+    "description": "Contact Card displays key contact information for a person or organization in a compact, scannable format.",
+    "created_at": "2026-02-03T11:39:03.090Z",
+    "updated_at": "2026-02-03T13:21:59.398Z",
+    "id": 141021770104556,
+    "schema": {
+      "heading": {
+        "type": "text",
+        "pos": 0,
+        "id": "tM7Ba7QaQUGQdopbu62Q8A"
+      },
+      "image": {
+        "type": "asset",
+        "pos": 1,
+        "filetypes": [
+          "images"
+        ],
+        "id": "y7O-D8d-QnasW2zT4OJOyA"
+      },
+      "name": {
+        "type": "text",
+        "pos": 2,
+        "id": "e46j8iJATBihu7v08o81ZQ",
+        "required": true
+      },
+      "position": {
+        "type": "text",
+        "pos": 3,
+        "id": "GEacotsYRiKHFrudOFFhnA",
+        "conditional_settings": [
+          {
+            "modifications": [
+              {
+                "display": "hide"
+              }
+            ],
+            "rule_match": "any",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "name",
+                  "field_attr": "value"
+                },
+                "validation": "empty",
+                "value": null
+              }
+            ]
+          }
+        ]
+      },
+      "quote": {
+        "type": "text",
+        "pos": 4,
+        "id": "GKT9ZcRNTlqEAay8QA9pbg"
+      },
+      "variant": {
+        "type": "option",
+        "pos": 5,
+        "use_uuid": true,
+        "id": "WTNwtokSQjSHpe20IjCIJQ",
+        "options": [
+          {
+            "_uid": "6266b3f2-089f-44b6-acf2-2fad76cf6479",
+            "name": "transparent",
+            "value": "transparent"
+          },
+          {
+            "_uid": "4b658c33-bb73-44ee-b868-5b3a0df0ef3e",
+            "value": "neutral",
+            "name": "neutral"
+          },
+          {
+            "_uid": "f4edb39b-fe6f-4493-a700-ef04edc1093c",
+            "value": "blue",
+            "name": "blue"
+          }
+        ],
+        "default_value": "transparent"
+      },
+      "cta": {
+        "type": "bloks",
+        "pos": 6,
+        "maximum": 1,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "button"
+        ],
+        "component_denylist": [],
+        "component_group_whitelist": [],
+        "component_group_denylist": [],
+        "component_tag_whitelist": [],
+        "component_tag_denylist": [],
+        "id": "gQjTgqKiQcqimKzfCG5q8w",
+        "minimum": 0,
+        "default_value": ""
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "contact-card",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-lavender)",
+    "icon": "message-square",
+    "internal_tags_list": [
+      {
+        "id": 138924270005278,
+        "name": "card"
+      }
+    ],
+    "internal_tag_ids": [
+      "138924270005278"
+    ],
     "content_type_asset_preview": null,
     "metadata": {}
   },
@@ -646,13 +883,69 @@
     "metadata": {}
   },
   {
-    "name": "footer",
+    "name": "footer-navigation-group",
     "display_name": null,
     "description": "",
-    "created_at": "2026-02-02T18:24:29.327Z",
-    "updated_at": "2026-02-02T18:24:29.327Z",
-    "id": 140767515967722,
-    "schema": {},
+    "created_at": "2026-02-03T12:10:40.005Z",
+    "updated_at": "2026-02-03T18:20:19.554Z",
+    "id": 141029539876752,
+    "schema": {
+      "title": {
+        "type": "text",
+        "pos": 0,
+        "id": "gzyvX65sSOOG_LGhwCmNPA",
+        "tooltip": true,
+        "description": "Title shown as a heading on top of the group section.",
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [],
+        "component_denylist": [],
+        "maximum": 1,
+        "required": true
+      },
+      "title_as": {
+        "type": "option",
+        "pos": 1,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "481e08ed-775c-41d6-8406-9e990213b409",
+            "value": "h2",
+            "name": "h2"
+          },
+          {
+            "_uid": "d376200c-e72e-489c-93b6-8403a299f10c",
+            "value": "h3",
+            "name": "h3"
+          },
+          {
+            "_uid": "d71ffee4-c581-4926-bddd-66b76ee43371",
+            "value": "h4",
+            "name": "h4"
+          },
+          {
+            "_uid": "2f32b488-14b7-493e-b354-12273f67aa2a",
+            "value": "h5",
+            "name": "h5"
+          }
+        ],
+        "id": "YKj_XgD5Tl-hdepbif8ejg",
+        "default_value": "h4",
+        "required": false
+      },
+      "footer_navigation_link": {
+        "type": "bloks",
+        "pos": 2,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "footer-navigation-link"
+        ],
+        "component_denylist": [],
+        "id": "5V11w7T3Qt63DjLe3ZvQoQ",
+        "required": true
+      }
+    },
     "image": null,
     "preview_field": null,
     "is_root": false,
@@ -660,7 +953,145 @@
     "is_nestable": true,
     "all_presets": [],
     "preset_id": null,
-    "real_name": "footer",
+    "real_name": "footer-navigation-group",
+    "component_group_uuid": "99b3a677-d974-419b-ba1d-28a2e8651c46",
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "footer-navigation-link",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-02-03T12:11:26.853Z",
+    "updated_at": "2026-02-03T12:31:22.809Z",
+    "id": 141029731766162,
+    "schema": {
+      "label": {
+        "type": "text",
+        "pos": 0,
+        "id": "xsX3rfVAS6KaIq0EUkMtaQ"
+      },
+      "url": {
+        "type": "multilink",
+        "pos": 1,
+        "id": "cWRZHttDTomM_zvb5v_ZGg",
+        "allow_target_blank": true
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "footer-navigation-link",
+    "component_group_uuid": "99b3a677-d974-419b-ba1d-28a2e8651c46",
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "footer-social-media",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-02-03T15:58:47.925Z",
+    "updated_at": "2026-02-03T16:00:23.085Z",
+    "id": 141085605586904,
+    "schema": {
+      "title": {
+        "type": "text",
+        "pos": 0,
+        "maximum": 1,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "footer-social-media-title"
+        ],
+        "component_denylist": [],
+        "id": "9cqYrVUEQPGe-Hfuebqg4w"
+      },
+      "link": {
+        "type": "bloks",
+        "pos": 1,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "footer-social-media-link"
+        ],
+        "component_denylist": [],
+        "id": "vZ02k698R7KlXuaUu02_ow"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "footer-social-media",
+    "component_group_uuid": "99b3a677-d974-419b-ba1d-28a2e8651c46",
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [],
+    "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "footer-social-media-link",
+    "display_name": null,
+    "description": "",
+    "created_at": "2026-02-03T15:47:39.047Z",
+    "updated_at": "2026-02-03T16:06:13.931Z",
+    "id": 141082865862343,
+    "schema": {
+      "label": {
+        "type": "text",
+        "pos": 0,
+        "id": "T7Q-_2hmRXev6h7mODp9Yg"
+      },
+      "url": {
+        "type": "multilink",
+        "pos": 1,
+        "allow_target_blank": true,
+        "id": "MgVlD9ctREqNJqVvKEhGww"
+      },
+      "icon": {
+        "type": "option",
+        "pos": 2,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "68c7343f-3959-4c8f-a424-5d1e6832c453",
+            "name": "Linkedin",
+            "value": "linkedin"
+          },
+          {
+            "_uid": "28773b17-7a6b-45c7-9468-a1aca510987a",
+            "value": "x",
+            "name": "X"
+          }
+        ],
+        "id": "LMOnVWsHSQ-3Imf8fBUhRw"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "footer-social-media-link",
     "component_group_uuid": "99b3a677-d974-419b-ba1d-28a2e8651c46",
     "color": null,
     "icon": null,
@@ -674,7 +1105,7 @@
     "display_name": null,
     "description": "",
     "created_at": "2026-02-02T10:08:27.561Z",
-    "updated_at": "2026-02-03T09:33:25.939Z",
+    "updated_at": "2026-02-03T18:26:18.610Z",
     "id": 140645611779144,
     "schema": {
       "logo_footer": {
@@ -689,24 +1120,57 @@
         "component_denylist": [],
         "maximum": 1
       },
-      "title_footer": {
+      "footer_title": {
         "type": "text",
         "pos": 1,
-        "id": "6f5duKxJS4ip7L1yl_JPtw"
+        "id": "6f5duKxJS4ip7L1yl_JPtw",
+        "tooltip": true,
+        "description": "By design, it is used as a part of the copyright text at the bottom.",
+        "maximum": 1,
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [],
+        "component_denylist": []
       },
       "footer_navigation": {
         "type": "bloks",
         "pos": 2,
-        "id": "NjECfVUyRPm6WShpDeTK2w"
+        "id": "NjECfVUyRPm6WShpDeTK2w",
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "footer-navigation-group"
+        ],
+        "component_denylist": [],
+        "tooltip": true,
+        "description": "Footer navigation is a parent to footer columns."
+      },
+      "footer_social_media": {
+        "type": "bloks",
+        "pos": 3,
+        "id": "mtkwPP1nTj6u8V3ZXfPfJA",
+        "restrict_type": "",
+        "restrict_components": true,
+        "component_whitelist": [
+          "footer-social-media"
+        ],
+        "component_denylist": [],
+        "component_group_whitelist": [],
+        "component_group_denylist": [],
+        "component_tag_whitelist": [],
+        "component_tag_denylist": [],
+        "conditional_settings": []
       },
       "copyright_text": {
         "type": "text",
-        "pos": 3,
-        "id": "027RMsOATimXRLIJ1BHWyg"
+        "pos": 4,
+        "id": "027RMsOATimXRLIJ1BHWyg",
+        "tooltip": true,
+        "description": "Copyright text that goes at the bottom of the footer. For example, \"All rights reserved.\""
       },
       "logo_header": {
         "type": "bloks",
-        "pos": 4,
+        "pos": 5,
         "conditional_settings": [],
         "restrict_type": "",
         "restrict_components": true,
@@ -722,7 +1186,7 @@
         "keys": [
           "logo_header"
         ],
-        "pos": 5,
+        "pos": 6,
         "type": "tab",
         "id": "rTcfEsMJSnWcy96IgfJfVQ"
       },
@@ -730,11 +1194,12 @@
         "display_name": "Footer",
         "keys": [
           "logo_footer",
-          "title_footer",
+          "footer_title",
           "copyright_text",
-          "footer_navigation"
+          "footer_navigation",
+          "footer_social_media"
         ],
-        "pos": 6,
+        "pos": 7,
         "type": "tab",
         "id": "-SOsmYOPRmOG3jVZvTwEwA"
       }
@@ -752,6 +1217,37 @@
     "icon": null,
     "internal_tags_list": [],
     "internal_tag_ids": [],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "image",
+    "display_name": null,
+    "description": "The Image component is used to display images with consistent styling.",
+    "created_at": "2026-02-03T16:01:42.742Z",
+    "updated_at": "2026-02-03T16:01:42.742Z",
+    "id": 141086321641500,
+    "schema": {},
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "image",
+    "component_group_uuid": null,
+    "color": null,
+    "icon": null,
+    "internal_tags_list": [
+      {
+        "id": 138924295253023,
+        "name": "content"
+      }
+    ],
+    "internal_tag_ids": [
+      "138924295253023"
+    ],
     "content_type_asset_preview": null,
     "metadata": {}
   },
@@ -995,7 +1491,7 @@
     "display_name": null,
     "description": "",
     "created_at": "2026-01-29T15:00:18.938Z",
-    "updated_at": "2026-02-03T09:57:27.358Z",
+    "updated_at": "2026-02-03T12:44:38.825Z",
     "id": 139301760777684,
     "schema": {
       "variant": {
@@ -1022,12 +1518,14 @@
       "heading": {
         "type": "text",
         "pos": 1,
-        "id": "AEWKu3ABRZOXvn8m-Gcy5Q"
+        "id": "AEWKu3ABRZOXvn8m-Gcy5Q",
+        "required": false
       },
       "title": {
         "type": "text",
         "pos": 2,
-        "id": "mSRAIyglTn-CmTgSMb5uaA"
+        "id": "mSRAIyglTn-CmTgSMb5uaA",
+        "required": false
       },
       "title_as": {
         "type": "option",

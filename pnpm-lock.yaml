@@ -11,6 +11,9 @@ importers:
       '@storyblok/react':
         specifier: ^5.4.20
         version: 5.4.21(next@16.1.5(@babel/core@7.28.6)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
+      '@svgr/webpack':
+        specifier: ^8.1.0
+        version: 8.1.0(typescript@5.9.3)
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -36,9 +39,6 @@ importers:
       '@commitlint/config-conventional':
         specifier: ^20.3.1
         version: 20.4.0
-      '@svgr/webpack':
-        specifier: ^8.1.0
-        version: 8.1.0(typescript@5.9.3)
       '@types/node':
         specifier: ^20.19.28
         version: 20.19.30
