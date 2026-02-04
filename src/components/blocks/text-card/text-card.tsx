@@ -10,28 +10,24 @@ interface TextCardProps {
 }
 
 export const TextCard = ({ blok }: TextCardProps) => {
-    const titleAs =
-        blok.title_as === 'text' || !blok.title_as ? 'p' : blok.title_as
+    const { variant, heading, title, title_as, link, lead_text, text } = blok
+    const cta = blok.cta?.[0]
 
     return (
-        <BaseTextCard {...sbEditable(blok)}>
-            {blok.heading && (
-                <BaseTextCard.Heading>{blok.heading}</BaseTextCard.Heading>
-            )}
-            {blok.title && (
-                <BaseTextCard.Title as={titleAs}>
-                    {blok.link?.url ? (
-                        <Link blokLink={blok.link}>{blok.title}</Link>
-                    ) : (
-                        blok.title
-                    )}
+        <BaseTextCard {...sbEditable(blok)} variant={variant}>
+            {heading && <BaseTextCard.Heading>{heading}</BaseTextCard.Heading>}
+            {title && (
+                <BaseTextCard.Title as={title_as}>
+                    {link?.url ? <Link blokLink={link}>{title}</Link> : title}
                 </BaseTextCard.Title>
             )}
-            <BaseTextCard.LeadText>{blok.lead_text}</BaseTextCard.LeadText>
-            <BaseTextCard.Text>{blok.text}</BaseTextCard.Text>
-            {blok.cta?.[0] && (
+            {lead_text && (
+                <BaseTextCard.LeadText>{lead_text}</BaseTextCard.LeadText>
+            )}
+            {text && <BaseTextCard.Text>{text}</BaseTextCard.Text>}
+            {cta && (
                 <BaseTextCard.CTA>
-                    <StoryblokComponent blok={blok.cta[0]} />
+                    <StoryblokComponent blok={cta} />
                 </BaseTextCard.CTA>
             )}
         </BaseTextCard>
