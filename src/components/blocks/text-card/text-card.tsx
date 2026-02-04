@@ -18,7 +18,7 @@ export const TextCard = ({ blok }: TextCardProps) => {
             {heading && <BaseTextCard.Heading>{heading}</BaseTextCard.Heading>}
             {title && (
                 <BaseTextCard.Title as={title_as}>
-                    {link?.url ? <Link blokLink={link}>{title}</Link> : title}
+                    {link ? <Link blokLink={link}>{title}</Link> : title}
                 </BaseTextCard.Title>
             )}
             {lead_text && (
