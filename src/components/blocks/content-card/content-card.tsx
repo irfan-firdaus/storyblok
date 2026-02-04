@@ -39,7 +39,7 @@ export const ContentCard = ({ blok }: ContentCardProps) => {
                 )}
                 {title && (
                     <BaseContentCard.Title as={title_as || 'h1'}>
-                        {link?.url ? (
+                        {link ? (
                             <Link blokLink={link}>{title}</Link>
                         ) : (
                             title
