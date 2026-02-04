@@ -1461,18 +1461,31 @@
     "display_name": null,
     "description": "RichTextCard is used to present blocks of textual information as a visually distinct, contained unit.",
     "created_at": "2026-02-04T12:13:19.345Z",
-    "updated_at": "2026-02-04T12:15:15.177Z",
+    "updated_at": "2026-02-04T12:26:06.053Z",
     "id": 141384086926564,
     "schema": {
       "leadText": {
-        "type": "text",
+        "type": "richtext",
         "pos": 0,
-        "id": "dOdEhsKmT96h2o_0DoCPIA"
+        "id": "dOdEhsKmT96h2o_0DoCPIA",
+        "customize_toolbar": true,
+        "toolbar": [
+          "bold",
+          "link",
+          "italic",
+          "quote"
+        ]
       },
       "text": {
-        "type": "text",
+        "type": "richtext",
         "pos": 1,
-        "id": "QO4_v3wyQY-Srr_jkzKnNQ"
+        "id": "QO4_v3wyQY-Srr_jkzKnNQ",
+        "customize_toolbar": true,
+        "toolbar": [
+          "bold",
+          "italic",
+          "link"
+        ]
       },
       "gap": {
         "type": "option",
@@ -1522,6 +1535,139 @@
     "internal_tag_ids": [
       "138924270005278",
       "139301716995186",
+      "138924295253023"
+    ],
+    "content_type_asset_preview": null,
+    "metadata": {}
+  },
+  {
+    "name": "tag",
+    "display_name": "Tag",
+    "description": "Tags are used to label, categorize, or highlight attributes of content in a compact and scannable way.",
+    "created_at": "2026-02-04T12:38:35.603Z",
+    "updated_at": "2026-02-04T13:03:31.058Z",
+    "id": 141390297515353,
+    "schema": {
+      "variant": {
+        "type": "option",
+        "pos": 0,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "e33590de-00a0-4c73-8247-bf227be136b8",
+            "name": "default",
+            "value": "default"
+          },
+          {
+            "_uid": "28e15a13-6516-4161-abcf-4a4cae44c861",
+            "value": "attention",
+            "name": "attention"
+          },
+          {
+            "_uid": "06081a07-c42c-4fa6-93f9-879938e7f9b1",
+            "value": "icon",
+            "name": "icon"
+          }
+        ],
+        "exclude_empty_option": true,
+        "required": true,
+        "default_value": "default",
+        "id": "96A_kd_yTPuwJWmPFQWiQw",
+        "conditional_settings": []
+      },
+      "text": {
+        "type": "text",
+        "pos": 1,
+        "id": "-TKM3jHlRhySgLpxxYbJdw",
+        "required": true
+      },
+      "icon": {
+        "type": "option",
+        "pos": 2,
+        "use_uuid": true,
+        "description": "Provide an optional icon to be displayed alongside the text content.",
+        "tooltip": true,
+        "options": [
+          {
+            "_uid": "fbe453fa-3326-497f-aff6-bb87b60911bf",
+            "name": "arrow",
+            "value": "arrow"
+          },
+          {
+            "_uid": "50ad5ea1-506b-4fbf-bd1f-e20cd176a9bd",
+            "value": "add",
+            "name": "add"
+          }
+        ],
+        "conditional_settings": [
+          {
+            "modifications": [
+              {
+                "display": "hide"
+              }
+            ],
+            "rule_match": "any",
+            "rule_conditions": [
+              {
+                "validated_object": {
+                  "type": "field",
+                  "field_key": "variant",
+                  "field_attr": "value"
+                },
+                "validation": "not_equals",
+                "value": "icon"
+              }
+            ]
+          }
+        ],
+        "id": "81gUVMCKT82x2LvxCAjleA",
+        "required": true
+      },
+      "size": {
+        "type": "option",
+        "pos": 3,
+        "use_uuid": true,
+        "options": [
+          {
+            "_uid": "44678e2f-6f3d-48ae-8005-dff5225f33b7",
+            "name": "small",
+            "value": "small"
+          },
+          {
+            "_uid": "0f63b36e-968e-4f5a-98d5-891f83897ad4",
+            "value": "medium",
+            "name": "medium"
+          }
+        ],
+        "default_value": "medium",
+        "exclude_empty_option": true,
+        "required": true,
+        "id": "UMAFWvBfT3qFqBKBglM8vw"
+      }
+    },
+    "image": null,
+    "preview_field": null,
+    "is_root": false,
+    "preview_tmpl": null,
+    "is_nestable": true,
+    "all_presets": [],
+    "preset_id": null,
+    "real_name": "Tag",
+    "component_group_uuid": null,
+    "color": "var(--sb-color-accent-background-light-red)",
+    "icon": "tag",
+    "internal_tags_list": [
+      {
+        "id": 138924295253023,
+        "name": "content"
+      },
+      {
+        "id": 141390246665750,
+        "name": "tag"
+      }
+    ],
+    "internal_tag_ids": [
+      "141390246665750",
       "138924295253023"
     ],
     "content_type_asset_preview": null,
