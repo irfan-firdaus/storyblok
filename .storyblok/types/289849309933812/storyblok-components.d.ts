@@ -128,8 +128,8 @@ export interface GlobalSettings {
 }
 
 export interface Image {
-  image?: StoryblokAsset;
-  altText?: string;
+  image: StoryblokAsset;
+  altText: string;
   component: "image";
   _uid: string;
   [k: string]: unknown;
@@ -139,9 +139,9 @@ export interface Logo {
   light?: StoryblokAsset;
   dark?: StoryblokAsset;
   alt: string;
-  lazy_loading?: "" | "lazy" | "eager";
-  small?: "" | "small" | "medium" | "large";
+  size?: "" | "small" | "medium" | "large";
   variant?: "" | "light" | "dark";
+  lazy_loading?: "" | "lazy" | "eager";
   component: "logo";
   _uid: string;
   [k: string]: unknown;
@@ -172,6 +172,7 @@ export interface Page {
     | Logo
     | MegaMenu
     | Page
+    | RichTextCard
     | Teaser
     | TextCard
     | Title
@@ -179,6 +180,15 @@ export interface Page {
   )[];
   seo?: unknown;
   component: "page";
+  _uid: string;
+  [k: string]: unknown;
+}
+
+export interface RichTextCard {
+  leadText?: string;
+  text?: string;
+  gap?: "" | "medium" | "large";
+  component: "rich-text-card";
   _uid: string;
   [k: string]: unknown;
 }

@@ -9,7 +9,7 @@
         outline: 0 solid var(--ks-color-blue-500);
         position: relative;
         transition: color var(--ks-transition-hover)
-        var(--ks-transition-ease-out);
+            var(--ks-transition-ease-out);
 
         &:not(.disabled) {
             cursor: pointer;
@@ -39,7 +39,7 @@
 
         &:active {
             transition: var(--ks-transition-hover) outline
-            var(--ks-transition-ease-in-out);
+                var(--ks-transition-ease-in-out);
         }
     }
 

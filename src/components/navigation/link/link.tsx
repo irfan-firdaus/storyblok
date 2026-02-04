@@ -7,11 +7,11 @@ import {
     ReactElement,
 } from 'react'
 
+
 import { Slot } from '@/components/utility/slot'
 import { cn } from '@/utils/cn'
 
 import styles from './link.module.css'
-
 
 const linkVariants = cva(styles.base, {
     variants: {
