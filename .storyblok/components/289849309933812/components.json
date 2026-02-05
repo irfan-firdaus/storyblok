@@ -72,7 +72,7 @@
     "display_name": null,
     "description": "Accordion Item",
     "created_at": "2026-02-03T15:12:28.395Z",
-    "updated_at": "2026-02-04T08:59:35.328Z",
+    "updated_at": "2026-02-05T09:53:25.612Z",
     "id": 141074220631595,
     "schema": {
       "title": {
@@ -82,7 +82,7 @@
         "required": true
       },
       "content": {
-        "type": "text",
+        "type": "textarea",
         "pos": 1,
         "restrict_type": "",
         "restrict_components": true,
@@ -1018,13 +1018,16 @@
     "display_name": null,
     "description": "",
     "created_at": "2026-02-03T15:47:39.047Z",
-    "updated_at": "2026-02-04T15:22:25.077Z",
+    "updated_at": "2026-02-05T09:36:33.689Z",
     "id": 141082865862343,
     "schema": {
       "title": {
         "type": "text",
         "pos": 0,
-        "id": "T7Q-_2hmRXev6h7mODp9Yg"
+        "id": "T7Q-_2hmRXev6h7mODp9Yg",
+        "required": true,
+        "tooltip": true,
+        "description": "The title is required for accessibility."
       },
       "url": {
         "type": "multilink",

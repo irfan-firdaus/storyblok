@@ -99,7 +99,7 @@ export interface FooterNavigationLink {
 }
 
 export interface FooterSocialMediaLink {
-  title?: string;
+  title: string;
   url?: Exclude<StoryblokMultilink, {linktype?: "email"} | {linktype?: "asset"}>;
   icon?: "" | "linkedin" | "x";
   component: "footer-social-media-link";
