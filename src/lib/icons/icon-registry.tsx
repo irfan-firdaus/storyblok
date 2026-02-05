@@ -1,13 +1,13 @@
 import { ComponentType, ReactElement, SVGProps } from 'react'
 
-import { AddIcon, ArrowLeftIcon } from '@/assets/icons'
+import { AddIcon, ArrowRightIcon } from '@/assets/icons'
 
 export const iconRegistry: Record<
     string,
     ComponentType<SVGProps<SVGSVGElement>>
 > = {
     add: AddIcon,
-    arrow: ArrowLeftIcon,
+    arrow: ArrowRightIcon,
 }
 
 export function getIcon(name: string | undefined) {

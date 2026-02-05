@@ -1,0 +1,57 @@
+@layer components {
+    .base {
+        position: relative;
+    }
+
+    /* Sizes */
+
+    .small {
+        width: 5rem;
+    }
+
+    .medium {
+        width: 8rem;
+    }
+
+    .large {
+        width: 12.5rem;
+    }
+
+    /* Variants */
+
+    .light {
+        path[data-id='logo-mask-one'],
+        path[data-id='logo-mask-two'] {
+            fill: var(--ks-color-neutral-0);
+        }
+
+        path[data-id='logo-mark'] {
+            fill: var(--ks-color-secondary-500);
+        }
+
+        path[data-id='logo-text'] {
+            fill: var(--ks-color-primary-500);
+        }
+    }
+
+    .dark {
+        path[data-id='logo-mask-one'],
+        path[data-id='logo-mask-two'],
+        path[data-id='logo-text'] {
+            fill: var(--ks-color-neutral-0);
+        }
+
+        path[data-id='logo-mark'] {
+            fill: var(--ks-color-secondary-500);
+        }
+    }
+
+    .inverse {
+        path[data-id='logo-mask-one'],
+        path[data-id='logo-mask-two'],
+        path[data-id='logo-text'],
+        path[data-id='logo-mark'] {
+            fill: var(--ks-color-neutral-0);
+        }
+    }
+}

@@ -18,5 +18,10 @@
     "name": "text",
     "id": 139301716995186,
     "object_type": "component"
+  },
+  {
+    "name": "tag",
+    "id": 141390246665750,
+    "object_type": "component"
   }
 ]
