@@ -46,7 +46,7 @@ export interface ContactCard {
 }
 
 export interface ContentCard {
-  variant?: "white" | "blue" | "neutral" | "transparent";
+  variant?: "white" | "blue" | "neutral" | "transparent" | "lightBlue" | "green" | "gold" | "orange";
   image?: StoryblokAsset;
   heading?: string;
   title?: string;
@@ -98,16 +98,8 @@ export interface FooterNavigationLink {
   [k: string]: unknown;
 }
 
-export interface FooterSocialMedia {
-  title?: string;
-  link?: FooterSocialMediaLink[];
-  component: "footer-social-media";
-  _uid: string;
-  [k: string]: unknown;
-}
-
 export interface FooterSocialMediaLink {
-  label?: string;
+  title?: string;
   url?: Exclude<StoryblokMultilink, {linktype?: "email"} | {linktype?: "asset"}>;
   icon?: "" | "linkedin" | "x";
   component: "footer-social-media-link";
@@ -119,7 +111,8 @@ export interface GlobalSettings {
   logo_footer?: Logo[];
   footer_title?: string;
   footer_navigation?: FooterNavigationGroup[];
-  footer_social_media?: FooterSocialMedia[];
+  footer_social_media_title?: string;
+  footer_social_media?: FooterSocialMediaLink[];
   copyright_text?: string;
   logo_header?: Logo[];
   component: "global-settings";
@@ -165,7 +158,6 @@ export interface Page {
     | FallbackTester
     | FooterNavigationGroup
     | FooterNavigationLink
-    | FooterSocialMedia
     | FooterSocialMediaLink
     | GlobalSettings
     | Image

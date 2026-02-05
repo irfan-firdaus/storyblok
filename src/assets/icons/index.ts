@@ -1,5 +1,6 @@
+export { default as AddIcon } from './source/Add.svg'
+export { default as ArrowLeftIcon } from './source/ArrowLeft.svg'
+export { default as ArrowRightIcon } from './source/ArrowRight.svg'
 export { default as CheckIcon } from './source/Check.svg'
 export { default as DownloadIcon } from './source/Download.svg'
 export { default as LinkIcon } from './source/Link.svg'
-export { default as AddIcon } from './source/Add.svg'
-export { default as ArrowLeftIcon } from './source/ArrowLeft.svg'

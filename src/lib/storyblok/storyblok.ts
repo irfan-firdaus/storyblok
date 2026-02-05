@@ -1,6 +1,7 @@
 import { apiPlugin, storyblokInit } from '@storyblok/react/rsc'
 
 import { Button } from '@/components/blocks/button'
+import { ContentCard } from '@/components/blocks/content-card'
 import { DownloadCard } from '@/components/blocks/download-card'
 import { Page } from '@/components/blocks/Page'
 import { Tag } from '@/components/blocks/tag'
@@ -17,6 +18,7 @@ export const storyblokComponents = {
     button: Button,
     title: Title,
     tag: Tag,
+    'content-card': ContentCard,
     'text-card': TextCard,
     'download-card': DownloadCard,
     'video-card': VideoCard,

@@ -1,5 +1,12 @@
 import { cva, type VariantProps } from 'class-variance-authority'
-import { type ComponentProps, type ReactNode } from 'react'
+import {
+    cloneElement,
+    type ComponentProps,
+    type ReactNode,
+    isValidElement,
+    ReactElement,
+} from 'react'
+
 
 import { Slot } from '@/components/utility/slot'
 import { cn } from '@/utils/cn'
@@ -51,14 +58,28 @@ export const Link = ({
 }: LinkProps) => {
     const RouterLink = asChild ? Slot : 'a'
 
-    const linkContent = [
-        icon && <span className={styles.icon}>{icon}</span>,
-        children,
-    ].filter(Boolean)
+    const labelContent =
+        asChild && isValidElement(children)
+            ? // eslint-disable-next-line @typescript-eslint/no-explicit-any
+              (children as ReactElement<any>).props.children
+            : children
 
-    if (iconPosition === 'trailing') {
-        linkContent.reverse()
-    }
+    const linkContent = (
+        <span
+            className={cn(
+                styles['content-wrapper'],
+                iconPosition && styles['with-icon']
+            )}
+            {...(iconPosition && { 'data-icon-pos': iconPosition })}
+        >
+            {icon && (
+                <span className={styles.icon} aria-hidden="true">
+                    {icon}
+                </span>
+            )}
+            {labelContent}
+        </span>
+    )
 
     if (href && !disabled) {
         // External link
@@ -85,13 +106,14 @@ export const Link = ({
             <RouterLink
                 href={href}
                 ref={ref}
-                className={cn(
-                    linkVariants({ variant, underline }),
-                    className
-                )}
+                className={cn(linkVariants({ variant, underline }), className)}
                 {...props}
             >
-                {linkContent}
+                {asChild
+                    ? isValidElement(children)
+                        ? cloneElement(children, undefined, linkContent)
+                        : children
+                    : linkContent}
             </RouterLink>
         )
     }

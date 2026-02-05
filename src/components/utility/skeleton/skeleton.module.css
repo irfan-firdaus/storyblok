@@ -1,0 +1,28 @@
+@layer components {
+    @keyframes skeleton-pulse {
+        0%,
+        100% {
+            opacity: 1;
+        }
+
+        50% {
+            opacity: 0.5;
+        }
+    }
+
+    .base {
+        animation: skeleton-pulse 1.2s var(--ks-transition-ease-in-out) infinite;
+        background-color: var(--ks-color-neutral-200);
+        border-radius: var(--ks-border-radius-sm);
+    }
+
+    /* Variant */
+
+    .primary {
+        background-color: var(--ks-color-primary-25);
+    }
+
+    .secondary {
+        background-color: var(--ks-color-secondary-50);
+    }
+}
