@@ -11,6 +11,7 @@ export const Accordion = ({ blok }: AccordionProps) => {
     if (!items || items.length === 0) {
         return (
             <Fallback
+                {...sbEditable(blok)}
                 title="Accordion not available"
                 message="Please add at least one accordion item."
             />

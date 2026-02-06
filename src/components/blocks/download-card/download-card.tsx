@@ -39,6 +39,7 @@ export const DownloadCard = ({ blok }: Props) => {
         if (!!blok._editable) {
             return (
                 <Fallback
+                    {...sbEditable(blok)}
                     title="Download card not available"
                     message={`No or wrong file provided. Please use one of the following file types: ${ALLOWED_EXTS.join()}`}
                 />
